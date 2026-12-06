@@ -1,12 +1,11 @@
 ---
 name: skip-to-the-end
-description: Short, plain answers in full sentences. The answer comes first, the waffle goes, and every fact stays. Use for /skip-to-the-end, skip to the end, get to the point, shorter answers, stop waffling or save my limits. Stays on until stop skipping or normal mode. Based on Caveman by Julius Brussee, rewritten as normal prose.
-triggers:
-  - skip to the end
-  - get to the point
-  - shorter answers
-  - stop waffling
-tags: [response-style, tokens, writing]
+description: Short, plain answers in full sentences: the answer first, no waffle, every fact kept. Use for skip to the end, get to the point, shorter answers or stop waffling. Stays on until normal mode.
+license: Apache-2.0
+metadata:
+  triggers: skip to the end, get to the point, shorter answers, stop waffling
+  tags: response-style, tokens, writing
+  based-on: Caveman by Julius Brussee (Apache-2.0), rewritten as normal prose
 ---
 
 # Skip to the End
