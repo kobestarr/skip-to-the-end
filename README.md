@@ -22,6 +22,29 @@ If you've already downloaded the folder, `cp -R skip-to-the-end ~/.claude/skills
 
 Type `/skip-to-the-end`, or say "get to the point" or "shorter answers". It stays on until you say "stop skipping" or "normal mode".
 
+## What people said about Caveman, and what changes here
+
+Caveman's a great idea and plenty of people love it. But I read through its GitHub issues, the Hacker News threads and the independent benchmarks, and these are the complaints Skip to the End was built around, in the words people used (checked against each source on 6 Dec 2026).
+
+| What people said | What Skip to the End does |
+|---|---|
+| "I'd rather not get used to AI jive-talk to get stuff done." ([Hacker News](https://news.ycombinator.com/item?id=47652814)) | It writes normal, complete sentences, with the articles and grammar left in. The answers get shorter because the warm-up, the recap and the repeats go, so it still reads like a person wrote it. |
+| "So, it's only worth using if you just like this response style" ([Hacker News](https://news.ycombinator.com/item?id=47648626)) | There's no new style to get used to. It reads like normal Claude, only shorter. |
+| "did not fetch the ANTHROPIC_BASE_URL from config and overwritten it with its own" ([#1247](https://github.com/JuliusBrussee/caveman/issues/1247)) and "The same task cost about 2.5x the plain CLI." ([#1361](https://github.com/JuliusBrussee/caveman/issues/1361)). Caveman fixed both within a day or two. | It's one SKILL.md file. There's no installer, CLI, proxy or hook, so it never touches your settings, and you remove it by deleting the folder. |
+| The per-turn mode reminder "costs tokens every turn" ([#1468](https://github.com/JuliusBrussee/caveman/issues/1468), since closed), and a hook adds "confident-sounding but unverified" file guesses to prompts ([#1607](https://github.com/JuliusBrussee/caveman/issues/1607), still open) | No hooks, so nothing gets added to your prompts. |
+| "I'm in ultracave mode, but PR descriptions are persisted outside chat…", so "mode chatter leaked into a persisted artifact" ([#1093](https://github.com/JuliusBrussee/caveman/issues/1093#issuecomment-6363406881)) | There's one mode and no ultra or megacave levels. It never announces itself, and anything saved outside the chat (code, comments, commit messages, documents, emails) is written in its normal style. |
+
+Two of the old complaints Caveman has already fixed, and Skip to the End keeps the same fixes. One is "When caveman edit code, caveman remove verbose comments" ([#278](https://github.com/JuliusBrussee/caveman/issues/278)). Both skills now say never to delete a comment you weren't asked to change. The other is "the model runs long multi-tool sequences without any user-facing text" ([#1127](https://github.com/JuliusBrussee/caveman/issues/1127)). Caveman dropped the rule that caused it, and Skip to the End asks for a one-line progress update every few minutes on long jobs.
+
+The early savings complaint was "Advertised saving: 65%. Measured saving: 8.5%." ([JetBrains](https://blog.jetbrains.com/ai/2026/07/speak-to-ai-agents-like-cavemen-tosave-tokens/), on 86 coding tasks). Caveman's own README now measures its voice against "Answer concisely." too. I don't claim a cost saving for Skip to the End. I measured words per answer against "Answer concisely.", and everything's in `evals/` so you can run it yourself.
+
+What it doesn't fix:
+
+- "The skill itself isn't free, though. It costs ~1–1.5k input tokens a turn" ([#1631](https://github.com/JuliusBrussee/caveman/issues/1631)). That's true here as well. Skip to the End's file is a little longer than Caveman's, so on a short chat it can cost more than it saves.
+- "Input tokens are the bottleneck" ([Hacker News](https://news.ycombinator.com/item?id=47648086)). It only shortens what Claude writes, so on long coding sessions, where most tokens are what Claude reads, the saving is small.
+- "Claude seems answer less good. We have more misunderstandings." ([Hacker News](https://news.ycombinator.com/item?id=47647930)). Full sentences should help with that, but the blind check below is mixed. Skip made 1 serious mistake to Caveman's 3, and it left out more small details (8 small gaps to Caveman's 2).
+- "Replies are still full prose from the first response on" ([#1318](https://github.com/JuliusBrussee/caveman/issues/1318), Caveman not sticking on newer models). I haven't tested yet whether Skip to the End stays on through a long session.
+
 ## Test it yourself
 
 Ask Claude the same question twice, once normally and once after `/skip-to-the-end`, and count the words.
