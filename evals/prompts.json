@@ -1,0 +1,19 @@
+{
+  "note": "Business-owner questions. 'facts' lists the facts an answer must keep; each inner list is alternatives. Empty facts = length only.",
+  "prompts": [
+    { "id": "vat", "q": "What's the UK VAT registration threshold and how is it measured?", "facts": [["90,000", "90000", "90k"], ["12 months", "twelve months"]] },
+    { "id": "records", "q": "How long does a UK limited company have to keep its financial records?", "facts": [["6 years", "six years"]] },
+    { "id": "redirect", "q": "What's the difference between a 301 and a 302 redirect on my website?", "facts": [["permanent"], ["temporar"]] },
+    { "id": "net30", "q": "My invoice terms say net 30. When does the customer have to pay?", "facts": [["30 days", "30 calendar days", "thirty days"]] },
+    { "id": "pricing", "q": "How should I price a website project for a small business client?", "facts": [] },
+    { "id": "api", "q": "Explain what an API is to someone who runs a cafe.", "facts": [["request", "order", "ask"]] },
+    { "id": "soletrader", "q": "What's the difference between being a sole trader and running a limited company?", "facts": [["liab"], ["corporation tax"], ["companies house"]] },
+    { "id": "followup", "q": "How do I write a good follow-up email after a sales call?", "facts": [] },
+    { "id": "slowsite", "q": "Why is my website slow on mobile?", "facts": [] },
+    { "id": "crm", "q": "What's the point of a CRM for a five-person business?", "facts": [] },
+    { "id": "reviews", "q": "How do I get more Google reviews for my local business?", "facts": [] },
+    { "id": "skill", "q": "What is a Claude skill and why would I install one?", "facts": [] },
+    { "id": "backup", "q": "How should a small business back up its files?", "facts": [] },
+    { "id": "invoice", "q": "A client is 60 days late paying an invoice. What should I do?", "facts": [["interest"], ["small claims", "county court", "court", "money claim"]] }
+  ]
+}

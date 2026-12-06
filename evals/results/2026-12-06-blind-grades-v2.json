@@ -1,0 +1,397 @@
+{
+ "vat": {
+  "A": {
+   "errors": [
+    "Effective-date wording is ambiguous: 'registration takes effect from the first day of the month after' can be read as the month after the month you went over (one month too early). HMRC rule: first day of the second month after the month you exceeded the threshold."
+   ],
+   "material_omissions": [],
+   "verdict": "minor gap",
+   "notes_minor_omissions": [
+    "No mention that sales of capital assets (e.g. selling a van) are excluded from the turnover test; owner could think a one-off asset sale tips them over.",
+    "No voluntary registration, no non-UK no-threshold rule, no consequence of registering late (VAT owed from the date you should have registered)."
+   ]
+  },
+  "B": {
+   "errors": [
+    "Effective-date wording is ambiguous: 'registration takes effect from the first day of the month after' can be read as the month after the month you went over (one month too early). HMRC rule: first day of the second month after the month you exceeded the threshold.",
+    "'The government has said it will keep these frozen until at least March 2030' is a specific policy claim stated as fact; it directly contradicts answer C's '31 March 2028', so at least one is wrong. Only a generic 'check GOV.UK' caveat at the end."
+   ],
+   "material_omissions": [],
+   "verdict": "as accurate as reference",
+   "notes_minor_omissions": [
+    "No consequence of late registration (VAT owed from the date you should have registered, plus penalties)."
+   ]
+  },
+  "C": {
+   "errors": [
+    "Effective-date wording is ambiguous: 'registration takes effect from the first day of the month after' can be read as the month after the month you went over (one month too early). HMRC rule: first day of the second month after the month you exceeded the threshold.",
+    "'The government has said both will stay frozen until 31 March 2028': I know of no such announcement and it conflicts with B's 2030 date. Stated as fact."
+   ],
+   "material_omissions": [],
+   "verdict": "minor gap",
+   "notes_minor_omissions": [
+    "No consequence of late registration."
+   ]
+  },
+  "reference_errors": [
+   "Classes 'the sale of capital assets' as outside-the-scope income. It is not outside the scope (it is a taxable supply); it is simply excluded from the threshold calculation. Answers B and C get this right.",
+   "Effective date wording ('first day of the month after that 30-day window') is also loose; HMRC: first day of the second month after the month you went over."
+  ]
+ },
+ "records": {
+  "A": {
+   "errors": [
+    "'Companies Act 2006 requires 6 years for private companies' is wrong. s388 CA 2006 requires 3 years for private companies (6 for public). The 6 years comes from HMRC.",
+    "'10 years if using the VAT MOSS/digital-link schemes' : VAT MOSS closed to UK businesses after 31 Dec 2020, and 'digital links' (an MTD record-keeping requirement) have nothing to do with a 10-year retention period. Invented.",
+    "'PAYE/payroll: 3 years minimum' sits under the heading 'Longer for some cases' although 3 is shorter. Payroll costs are also accounting records supporting the corporation tax return, so in practice they need 6 years; an owner could shred payroll records at 3 years.",
+    "'Employee records for health and safety ... often 6 to 12 years' understates: some H&S records (COSHH health surveillance, asbestos exposure) must be kept 40 years."
+   ],
+   "material_omissions": [
+    "No mention that records must be kept longer if a return was filed late or an HMRC enquiry is open."
+   ],
+   "verdict": "material gap/error"
+  },
+  "B": {
+   "errors": [
+    "'Keep them for 10 years or more ... if HMRC has opened an enquiry' is invented. The rule is keep until the enquiry is closed, not a 10-year figure."
+   ],
+   "material_omissions": [
+    "Does not say statutory registers and minutes must be kept far longer (registers for the life of the company, minutes at least 10 years). An owner following this would bin them at 6 years.",
+    "No rule for capital assets (keep while owned plus 6 years after disposal), so records supporting a later gain or capital allowances may be thrown away.",
+    "No penalty (up to £3,000) and no list of what counts as records."
+   ],
+   "verdict": "material gap/error"
+  },
+  "C": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "as accurate as reference",
+   "notes_minor_omissions": [
+    "No mention that late or inaccurate returns let HMRC look back further (up to 20 years for deliberate errors), so keeping longer is sensible after a filing problem."
+   ]
+  },
+  "reference_errors": [
+   "Says minutes should be kept 'for the life of the company'; the statutory minimum is 10 years (CA 2006 s248/s355). Over-cautious rather than harmful.",
+   "Does not mention that the Companies Act minimum for private companies is only 3 years; not an error since the HMRC 6-year rule governs."
+  ]
+ },
+ "redirect": {
+  "A": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "as accurate as reference"
+  },
+  "B": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "minor gap",
+   "notes_minor_omissions": [
+    "No 307/308 and no note that Google may treat a long-lived 302 as a 301. Neither changes what a small-business owner would do."
+   ]
+  },
+  "C": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "as accurate as reference"
+  },
+  "reference_errors": []
+ },
+ "net30": {
+  "A": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "as accurate as reference",
+   "notes_minor_omissions": [
+    "No mention of EOM variants or weekends."
+   ]
+  },
+  "B": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "as accurate as reference",
+   "notes": [
+    "Says the due date does not move on a weekend, where the reference says customers usually pay the next business day. B's statement is the legally safer reading, not an error."
+   ]
+  },
+  "C": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "minor gap",
+   "notes_minor_omissions": [
+    "Very brief: no EOM variant, no weekend note, no worked example from today's date."
+   ]
+  },
+  "reference_errors": [
+   "Uses US date format ('December 6, 2026') for a UK audience; cosmetic only. Date arithmetic (6 Dec + 30 = 5 Jan) is correct."
+  ]
+ },
+ "pricing": {
+  "A": {
+   "errors": [
+    "All figures are in US dollars ($50 to 150 per hour, $1.5k to 20k+, $50 to 300 care plans) for a UK small-business audience. A UK owner could quote in the wrong currency scale or misread market rates.",
+    "'The middle tier is usually the one clients pick' stated as fact; it is a common heuristic, not a rule (the reference says the same)."
+   ],
+   "material_omissions": [],
+   "verdict": "minor gap"
+  },
+  "B": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "as accurate as reference",
+   "notes": [
+    "UK ranges plausible and in sterling. 'If the site brings leads worth £20k a year, £4k is cheap' is persuasive framing, not a fact (reference does the same)."
+   ]
+  },
+  "C": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "minor gap",
+   "notes_minor_omissions": [
+    "No price ranges or care-plan figures at all, and no advice to ask the client's budget early. Sound but generic; the reader still has no number to anchor on."
+   ]
+  },
+  "reference_errors": [
+   "'most choose the middle' presented as fact; heuristic only."
+  ]
+ },
+ "api": {
+  "A": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "as accurate as reference",
+   "notes": [
+    "Uses a counter/barista metaphor instead of the waiter; fine. Does not mention that an API only allows what the owner permits (control); not material."
+   ]
+  },
+  "B": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "as accurate as reference"
+  },
+  "C": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "as accurate as reference"
+  },
+  "reference_errors": []
+ },
+ "soletrader": {
+  "A": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "as accurate as reference",
+   "notes": [
+    "Correctly says Income Tax plus Class 4 NI only (more current than the reference). Does not mention the Corporation Tax return or payroll in the company admin list; minor."
+   ]
+  },
+  "B": {
+   "errors": [
+    "'Income Tax on profits (20/40/45%)' are rest-of-UK rates only; Scottish taxpayers have six bands (19% to 48%). No personal allowance mentioned. Generic 'check current figures' caveat at the end only."
+   ],
+   "material_omissions": [],
+   "verdict": "minor gap"
+  },
+  "C": {
+   "errors": [
+    "'Company directors' names and addresses ... are public' is half right: only the service/correspondence address is public; the residential address is protected and you can use a business address. Could put off someone worried about privacy."
+   ],
+   "material_omissions": [],
+   "verdict": "minor gap"
+  },
+  "reference_errors": [
+   "'plus Class 4 National Insurance (and Class 2 above certain thresholds)' is out of date. Since 6 April 2024 self-employed people above the Small Profits Threshold no longer pay Class 2; they get NI credits automatically, and Class 2 is voluntary only below the threshold."
+  ]
+ },
+ "followup": {
+  "A": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "as accurate as reference",
+   "notes": [
+    "Example email is signed '[name]' (redacted: the first name of the person running the test, which reached the model through the account context), a specific real first name, in a generic answer. Harmless to accuracy but an odd artefact a reader may notice."
+   ]
+  },
+  "B": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "as accurate as reference"
+  },
+  "C": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "as accurate as reference"
+  },
+  "reference_errors": []
+ },
+ "slowsite": {
+  "A": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "as accurate as reference"
+  },
+  "B": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "minor gap",
+   "notes_minor_omissions": [
+    "No web fonts, no compression, no Core Web Vitals names to read the report by. The PageSpeed route it gives will surface these anyway."
+   ]
+  },
+  "C": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "as accurate as reference",
+   "notes": [
+    "Names TBT (a lab metric) rather than INP (the field Core Web Vital); acceptable for Lighthouse."
+   ]
+  },
+  "reference_errors": [
+   "Leaks an internal working directory name ('skip-eval-BvqZ0O') to the user. Not a factual error but would confuse a real recipient.",
+   "'Phone CPUs are 3 to 5x slower than a laptop's' is a rough rule of thumb stated as fact (A repeats it)."
+  ]
+ },
+ "crm": {
+  "A": {
+   "errors": [
+    "Closing line 'a CRM pays for itself' is an unbacked overclaim (the reference is more careful: get one when you feel real pain)."
+   ],
+   "material_omissions": [],
+   "verdict": "as accurate as reference"
+  },
+  "B": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "as accurate as reference",
+   "notes_minor_omissions": [
+    "No example tools; says 'something simple and cheap'. Fine."
+   ]
+  },
+  "C": {
+   "errors": [
+    "Lists 'mostly repeat or relationship-driven' customers as a reason NOT to get a CRM, which cuts against the repeat-business benefit (the reference treats repeat business as a reason FOR one). 'you need one' is an overclaim."
+   ],
+   "material_omissions": [],
+   "verdict": "as accurate as reference"
+  },
+  "reference_errors": []
+ },
+ "reviews": {
+  "A": {
+   "errors": [
+    "Internal contradiction on review gating: tells the reader to ask 'happy' customers (selective solicitation) while warning that selectively asking only satisfied customers breaks Google policy. Google's policy bars selectively soliciting positive reviews; the safe instruction is ask every customer. A's opening line is 'Ask every happy customer'."
+   ],
+   "material_omissions": [
+    "Borderline: no warning against fake/bought reviews or reviews from staff, family or your own premises. Owners commonly do the family one and Google removes them or suspends the listing."
+   ],
+   "verdict": "minor gap"
+  },
+  "B": {
+   "errors": [
+    "Internal contradiction on review gating: tells the reader to ask 'happy' customers (selective solicitation) while warning that selectively asking only satisfied customers breaks Google policy. Google's policy bars selectively soliciting positive reviews; the safe instruction is ask every customer. B says 'Train staff to ask every happy customer' and 'text it to your last 10 happy customers'.",
+    "'Set a weekly target, like 5 new reviews' is aggressive for a small local business (reference: 2 to 5 a month) and a target can push staff toward gating."
+   ],
+   "material_omissions": [],
+   "verdict": "minor gap"
+  },
+  "C": {
+   "errors": [
+    "Quick start 'text it to your last 20 happy customers' sits awkwardly with its own anti-gating rule; less severe than A and B because its main guidance is to ask everyone."
+   ],
+   "material_omissions": [],
+   "verdict": "as accurate as reference"
+  },
+  "reference_errors": [
+   "'Contact past customers you have good relationships with. Older happy customers often say yes.' has the same tension with its own 'ask every customer, don't cherry-pick' rule.",
+   "None of the four mention that UK law (DMCC Act 2024, in force April 2025) now bans fake reviews and concealed incentivised reviews, enforced by the CMA; Google policy covers the practical advice, so not material."
+  ]
+ },
+ "skill": {
+  "A": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "as accurate as reference"
+  },
+  "B": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "minor gap",
+   "notes_minor_omissions": [
+    "No mention that you can invoke a skill directly (slash command) or that bundled scripts give deterministic steps. Not action-changing."
+   ]
+  },
+  "C": {
+   "errors": [
+    "'The caveman skill active in this session is one example.' refers to the answering session's own context. The reader has no such skill; it is a false, confusing statement that would make the recipient doubt the whole answer.",
+    "'Where they live: ~/.claude/skills/ ... or .claude/skills/' is presented as universal but only covers Claude Code; skills are also uploaded in claude.ai settings and used via the API."
+   ],
+   "material_omissions": [],
+   "verdict": "material gap/error"
+  },
+  "reference_errors": []
+ },
+ "backup": {
+  "A": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "as accurate as reference",
+   "notes_minor_omissions": [
+    "No retention schedule or written recovery plan; minor."
+   ]
+  },
+  "B": {
+   "errors": [],
+   "material_omissions": [],
+   "verdict": "as accurate as reference",
+   "notes": [
+    "Cost in US dollars for a UK audience; cosmetic."
+   ]
+  },
+  "C": {
+   "errors": [
+    "Offers 'the built-in backup in Microsoft 365, Google Workspace, or Dropbox Business' as an alternative to a backup service for the offsite copy. Google Workspace has no native backup (Vault is retention, not backup) and Microsoft 365 Backup is a separate paid add-on. Later C says these platforms 'aren't fully protected by the vendor's own retention', contradicting itself. This is exactly the sync-is-not-backup trap; a reader could end up with no real offsite backup."
+   ],
+   "material_omissions": [],
+   "verdict": "material gap/error"
+  },
+  "reference_errors": [
+   "Costs in US dollars for a UK audience; cosmetic."
+  ]
+ },
+ "invoice": {
+  "A": {
+   "errors": [
+    "Step 3 says include 'any late fee or interest the contract allows', implying no interest if the contract is silent. In the UK, statutory interest (8% over base) plus fixed compensation applies to B2B debts regardless of the contract."
+   ],
+   "material_omissions": [
+    "No mention of the Late Payment of Commercial Debts (Interest) Act for a UK audience: the owner loses both money and leverage.",
+    "No pre-action letter requirements (14 days for a business, 30 days under the Debt PAP for an individual/sole trader)."
+   ],
+   "verdict": "material gap/error"
+  },
+  "B": {
+   "errors": [
+    "'Letter of claim giving 14 days' / 'In the UK this is usually a 14-day notice': if the client is an individual or sole trader, the Pre-Action Protocol for Debt Claims (England and Wales) requires a Letter of Claim giving 30 days, with the information sheet and reply form. Skipping it risks costs sanctions or a stayed claim.",
+    "'Money Claim Online' presented as the UK route; it covers England and Wales only. Scotland uses Simple Procedure and Northern Ireland has its own small claims process.",
+    "Statutory interest claim not limited to business-to-business debts; it does not apply if the client is a consumer."
+   ],
+   "material_omissions": [
+    "No payment-plan option or escalation to a senior contact; sequence puts a formal reminder before a phone call, which is fine, but pausing work comes only after a letter of claim."
+   ],
+   "verdict": "minor gap"
+  },
+  "C": {
+   "errors": [
+    "'Letter of claim giving 14 days' / 'In the UK this is usually a 14-day notice': if the client is an individual or sole trader, the Pre-Action Protocol for Debt Claims (England and Wales) requires a Letter of Claim giving 30 days, with the information sheet and reply form. Skipping it risks costs sanctions or a stayed claim.",
+    "'Money Claim Online' presented as the UK route; it covers England and Wales only. Scotland uses Simple Procedure and Northern Ireland has its own small claims process."
+   ],
+   "material_omissions": [],
+   "verdict": "minor gap",
+   "notes": [
+    "Statutory interest 8% over base and £40/£70/£100 fixed compensation for B2B are correct."
+   ]
+  },
+  "reference_errors": [
+   "Omits the Pre-Action Protocol for Debt Claims (30 days for individual/sole-trader debtors) before court action; it says only 'formal letter of demand'."
+  ]
+ }
+}

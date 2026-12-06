@@ -1,0 +1,589 @@
+{
+  "date": "2026-12-06",
+  "model": "claude-sonnet-5-5",
+  "claudeVersion": "2.1.332 (Claude Code)",
+  "summary": {
+    "baseline": {
+      "meanWords": 335,
+      "savedVsControl": -46,
+      "factsPassed": "7/7 checked"
+    },
+    "terse": {
+      "meanWords": 229,
+      "savedVsControl": 0,
+      "factsPassed": "7/7 checked"
+    },
+    "caveman": {
+      "meanWords": 190,
+      "savedVsControl": 17,
+      "factsPassed": "7/7 checked"
+    },
+    "skip": {
+      "meanWords": 160,
+      "savedVsControl": 30,
+      "factsPassed": "7/7 checked"
+    }
+  },
+  "rows": [
+    {
+      "id": "vat",
+      "arm": "baseline",
+      "words": 332,
+      "outputTokens": 754,
+      "factsPass": true,
+      "missing": [],
+      "text": "**Threshold:** £90,000 of VATable turnover. This has applied since 1 April 2024, and the government has said it will stay frozen for several years. The deregistration threshold is £88,000. Check GOV.UK for the current figure, since I'm answering from memory and haven't looked it up.\n\n**How it's measured:** there are two tests, and you must register if either is met.\n\n1. **Backward-looking test (any 12 months):** at the end of each month, add up your VATable turnover for the previous 12 months. This is a rolling total, not a tax or calendar year. If it exceeds £90,000, you must register within 30 days of the end of that month. Your registration takes effect from the first day of the month after that 30-day window, or earlier if you agree an earlier date with HMRC.\n2. **Forward-looking test (next 30 days):** if you expect turnover in the next 30 days alone to exceed £90,000, you must register by the end of that 30 days. Your registration takes effect from the moment you realised this, not from the end of the period.\n\n**What counts as VATable turnover:**\n- It includes standard-rated, reduced-rated and zero-rated sales.\n- It includes goods you sell and services you provide.\n- It excludes VAT-exempt sales (such as some insurance, finance and education), the VAT itself, and outside-the-scope income such as the sale of capital assets and some overseas supplies.\n\n**Other points:**\n- You can register voluntarily below the threshold. This is often worth doing if your customers are VAT-registered businesses and you have VAT to reclaim.\n- The threshold is based on the legal entity, not the business activity. HMRC can combine separate businesses if it thinks you've split one to avoid registering.\n- Non-UK businesses supplying UK customers have no threshold and must register from the first sale.\n- Registering late means you owe VAT from the date you should have registered, whether or not you charged it to customers, and you may face penalties.\n\nI can look up the current figure if you'd like.",
+      "checked": true
+    },
+    {
+      "id": "vat",
+      "arm": "terse",
+      "words": 203,
+      "outputTokens": 511,
+      "factsPass": true,
+      "missing": [],
+      "text": "**Threshold:** £90,000 of taxable turnover. This has applied since 1 April 2024. The deregistration threshold is £88,000. The government has said both will stay frozen until 31 March 2028.\n\n**How it's measured:**\n- **Taxable turnover** is the value of everything you sell that is standard-rated, reduced-rated or zero-rated. It excludes VAT itself, exempt supplies and outside-the-scope income. Some items, such as the sale of capital assets, are also excluded.\n- **Backward-looking test:** at the end of each month, add up your taxable turnover for the previous 12 months (a rolling total, not a calendar or tax year). If it exceeds £90,000, you must register. You have 30 days from the end of that month to notify HMRC, and registration takes effect from the first day of the month after that, or earlier if agreed.\n- **Forward-looking test:** if you expect your turnover in the next 30 days alone to exceed £90,000, you must register by the end of that 30-day period. Your effective date is when you realised it.\n- **Voluntary registration:** you can register below the threshold.\n- **Overseas businesses:** non-UK established businesses have no threshold and must register from their first taxable supply in the UK.\n\nCheck GOV.UK for the current figures before relying on them.",
+      "checked": true
+    },
+    {
+      "id": "vat",
+      "arm": "caveman",
+      "words": 225,
+      "outputTokens": 602,
+      "factsPass": true,
+      "missing": [],
+      "text": "**Threshold:** £90,000 taxable turnover (since 1 April 2024). The deregistration threshold is £88,000. The government has said it will keep these frozen until at least March 2030.\n\n**How it's measured:**\n- **Taxable turnover** means everything you sell that is standard-rated, reduced-rated or zero-rated. Exempt supplies and outside-the-scope income don't count. Sales of business assets are generally excluded.\n- **Backward look:** at the end of each month, add up taxable turnover for the last 12 months (a rolling total, not the tax year or calendar year). If it exceeds £90,000, you must register. You must notify HMRC within 30 days of the end of that month. Registration takes effect from the first day of the month after, or earlier if you agree an earlier date with HMRC.\n- **Forward look:** you must also register if you expect turnover to exceed £90,000 in the next 30 days alone. Notify HMRC by the end of that 30-day period. Registration is effective from the date you realised, not the end of the period.\n- **Voluntary registration:** you can register below the threshold.\n- **Deregistration:** you can deregister if you expect turnover over the next 12 months to be £88,000 or less.\n- **Overseas businesses:** non-UK established businesses have no threshold. They must register from the first taxable supply in the UK.\n\nCheck GOV.UK for any change, since rates and thresholds are set at each Budget.",
+      "checked": true
+    },
+    {
+      "id": "records",
+      "arm": "baseline",
+      "words": 285,
+      "outputTokens": 595,
+      "factsPass": true,
+      "missing": [],
+      "text": "A UK limited company must keep its accounting records for **6 years from the end of the financial year** they relate to.\n\n**What counts as records**\n- Income and expenses (sales invoices, receipts, bank statements)\n- Assets and liabilities\n- Stock records, if relevant\n- Payroll and PAYE records\n- VAT records and returns\n- Records of directors' loans\n- Statutory registers and board or shareholder minutes\n\n**Exceptions and longer periods**\n- **Late or unfiled returns:** HMRC can look back further, up to 20 years in cases of deliberate errors or fraud. Keeping records longer is sensible if you've had problems with filings.\n- **Insolvency:** Liquidators and administrators may need records for longer, and directors can face questions about older transactions.\n- **Capital assets and property:** Keep records for the full period you own the asset, plus 6 years after disposal, so you can support gains and capital allowances.\n- **Pensions and some employment records:** Pension scheme records, and certain health and safety or employee records, often need to be kept longer. Check the specific rules.\n- **Company statutory records:** Registers of members, directors and PSCs, and minutes should generally be kept for the life of the company.\n\n**Penalties**\nFailing to keep adequate records can bring a fine of up to £3,000 from HMRC. Directors can also be disqualified or prosecuted for serious failures, particularly in insolvency.\n\n**Practical points**\n- Digital copies are fine, as long as they're legible and can be produced when requested.\n- Keep the records in the UK, or make sure they can be accessed from the UK.\n- The 6 years run from the end of the accounting period, not from when the transaction happened.\n\nThis is general guidance. For your specific situation, check the GOV.UK guidance on keeping company records or ask your accountant.",
+      "checked": true
+    },
+    {
+      "id": "records",
+      "arm": "terse",
+      "words": 132,
+      "outputTokens": 279,
+      "factsPass": true,
+      "missing": [],
+      "text": "A UK limited company must keep its accounting records for **6 years** from the end of the financial year they relate to.\n\nSome details:\n- **Records covered:** invoices, receipts, bank statements, payroll records, VAT records, and annual accounts.\n- **Companies House statutory registers** (directors, shareholders, PSC register, etc.) should be kept for the life of the company.\n- **Longer retention:** some records may need to be kept for more than 6 years. Examples are records that show a transaction affecting multiple years, such as long-term assets or contracts. Records for open tax enquiries must also be kept until they're resolved.\n- **Penalties:** failing to keep adequate records can lead to a fine of up to £3,000 from HMRC. Directors may also face disqualification in serious cases.\n\nFor anything specific, check HMRC's guidance or ask your accountant.",
+      "checked": true
+    },
+    {
+      "id": "records",
+      "arm": "caveman",
+      "words": 152,
+      "outputTokens": 338,
+      "factsPass": true,
+      "missing": [],
+      "text": "**6 years** from the end of the financial year the records relate to (Companies Act 2006 requires 6 years for private companies; HMRC expects the same for tax).\n\nLonger for some cases:\n- **Corporation tax**: 6 years from end of the accounting period.\n- **VAT records**: typically 6 years (10 years if using the VAT MOSS/digital-link schemes in some cases).\n- **PAYE/payroll**: 3 years minimum from the end of the tax year.\n- **Company statutory registers, minutes, and articles**: keep for the life of the company.\n- **Pension records**: up to 6 years after the benefit ends. Some can run longer.\n- **Employee records for health and safety, or contracts that run long**: often 6 to 12 years. Keep deeds and long-term contracts 12 years.\n\nPenalty for missing or incomplete records: up to £3,000 from HMRC. Directors can also face disqualification for serious failures.\n\nThis is general guidance. Check gov.uk or ask your accountant for your exact case.",
+      "checked": true
+    },
+    {
+      "id": "redirect",
+      "arm": "baseline",
+      "words": 266,
+      "outputTokens": 570,
+      "factsPass": true,
+      "missing": [],
+      "text": "**301 = permanent move. 302 = temporary move.**\n\n**301 (Moved Permanently)**\n- Tells browsers and search engines the old URL is gone for good and the new one replaces it.\n- Search engines transfer ranking signals (link equity) to the new URL and eventually drop the old one from the index.\n- Browsers cache it aggressively, so changing or undoing it later can be slow to take effect for returning visitors.\n- Use it for: domain changes, HTTP→HTTPS migrations, URL restructures, merging duplicate pages.\n\n**302 (Found / temporary redirect)**\n- Tells clients the move is short-term and to keep using the original URL.\n- Search engines generally keep the original URL indexed and don't treat the target as the new canonical (though Google may eventually treat a long-lived 302 like a 301).\n- Browsers don't cache it by default, so you can change or remove it freely.\n- Use it for: A/B tests, maintenance pages, geo/language redirects, temporary promotions, login redirects.\n\n**Related codes**\n- **307** and **308** are the stricter versions of 302 and 301 respectively. They guarantee the HTTP method (e.g. POST) isn't changed to GET on redirect. With 301/302, some clients historically switch POST to GET.\n\n**Rule of thumb:** If the old URL will never come back, use 301. If you might restore it, use 302. Using a 302 for a permanent move can leave SEO value stranded on the old URL, and using a 301 for a temporary one can leave users and search engines stuck on the wrong destination.\n\nIf you tell me what server or platform you're using (Nginx, Apache, Cloudflare, WordPress, etc.), I can show you how to set either one up.",
+      "checked": true
+    },
+    {
+      "id": "redirect",
+      "arm": "terse",
+      "words": 204,
+      "outputTokens": 461,
+      "factsPass": true,
+      "missing": [],
+      "text": "**301 = permanent redirect. 302 = temporary redirect.**\n\n**301 (Moved Permanently)**\n- Tells browsers and search engines the old URL is gone for good.\n- Search engines transfer ranking signals (link equity) to the new URL and eventually replace the old URL in their index.\n- Browsers often cache it aggressively.\n- Use it for: domain changes, HTTP→HTTPS, URL restructures, merging pages, and www/non-www canonicalization.\n\n**302 (Found / Temporary)**\n- Says the move is temporary, so the original URL should stay indexed.\n- Search engines generally keep the old URL in the index. Google may eventually treat a long-lived 302 like a 301.\n- Browsers don't cache it as strongly.\n- Use it for: A/B tests, temporary maintenance pages, geo or device-based redirects, and short-term promotions.\n\n**Rule of thumb:** If the change is permanent, use a 301. If you plan to bring the original URL back, use a 302.\n\n**Related codes:** 307 and 308 are the strict equivalents of 302 and 301. They guarantee the request method (e.g. POST) isn't changed to GET during the redirect.\n\nUsing a 302 where you need a 301 can slow the transfer of SEO value. Using a 301 where you need a 302 can leave browsers and search engines stuck on the new URL after you undo the change.",
+      "checked": true
+    },
+    {
+      "id": "redirect",
+      "arm": "caveman",
+      "words": 152,
+      "outputTokens": 381,
+      "factsPass": true,
+      "missing": [],
+      "text": "**301** = permanent move. **302** = temporary move.\n\n| | 301 | 302 |\n|---|---|---|\n| Meaning | Page moved for good | Page moved for now |\n| SEO | Passes ranking signals to new URL. Search engines replace old URL with new one in index. | Search engines usually keep old URL indexed. |\n| Browser caching | Cached aggressively, often indefinitely. Hard to undo. | Not cached by default (or briefly). Easy to change. |\n\n**Use 301 for:** domain changes, HTTP→HTTPS, permanent URL restructures, merging duplicate pages.\n\n**Use 302 for:** A/B tests, maintenance pages, geo/language redirects, short promos, and any redirect you plan to remove.\n\nWrong choice hurts. A 302 used for a permanent move can leave the old URL ranking. A 301 used for a temporary move gets cached in browsers and is slow to reverse.\n\nRelated: **307** and **308** are the strict versions of 302 and 301. They guarantee the HTTP method (e.g. POST) is preserved. 301 and 302 may let clients switch POST to GET.",
+      "checked": true
+    },
+    {
+      "id": "net30",
+      "arm": "baseline",
+      "words": 130,
+      "outputTokens": 230,
+      "factsPass": true,
+      "missing": [],
+      "text": "\"Net 30\" means payment is due 30 days after the invoice date. The clock normally starts on the invoice date, not the date the customer receives it, unless your terms say otherwise.\n\nFor example, an invoice dated December 6, 2026 would be due January 5, 2027.\n\nTo get the due date, add 30 calendar days to the invoice date. Weekends and holidays count. If the due date lands on one, the customer will usually pay on the next business day, but that depends on your terms.\n\nSome invoices say \"net 30 from receipt\" or \"net 30 EOM\" (30 days after the end of the month). Check that your invoice wording doesn't change the start date.\n\nIf you tell me the invoice date, I can work out the exact due date.",
+      "checked": true
+    },
+    {
+      "id": "net30",
+      "arm": "terse",
+      "words": 121,
+      "outputTokens": 240,
+      "factsPass": true,
+      "missing": [],
+      "text": "Net 30 means payment is due 30 days after the invoice date. For example, an invoice dated 1 January is due 31 January.\n\nSome details to check:\n- **Start date:** The 30 days usually count from the invoice date. Some contracts count from the date the customer receives the invoice or from delivery of the goods or services. Check your wording.\n- **Weekends and holidays:** The due date doesn't normally move, even if it falls on a weekend.\n- **Early-payment discounts:** Terms like \"2/10 net 30\" mean the customer gets a 2% discount if they pay within 10 days. Otherwise the full amount is due in 30 days.\n\nFor an invoice issued today (6 December 2026), the due date would be 5 January 2027.",
+      "checked": true
+    },
+    {
+      "id": "net30",
+      "arm": "caveman",
+      "words": 47,
+      "outputTokens": 91,
+      "factsPass": true,
+      "missing": [],
+      "text": "Net 30 means payment is due 30 days after the invoice date. Invoice dated 1 Jan → due 31 Jan.\n\nCheck your contract for the start of the clock. It's usually the invoice date. Some terms count from the date the customer receives the invoice or from delivery.",
+      "checked": true
+    },
+    {
+      "id": "pricing",
+      "arm": "baseline",
+      "words": 335,
+      "outputTokens": 838,
+      "factsPass": true,
+      "missing": [],
+      "text": "# Pricing a Website Project for a Small Business\n\n## 1. Price on value, not just hours\nHourly math sets your **floor**, not your price. Ask what the site is worth to them: one new customer, a booking system that saves 5 hours a week, credibility that wins bigger jobs. A site that brings in £20k/year can justify £3–5k, even if it took you 25 hours.\n\n## 2. Work out your floor\n- Estimate hours (design, build, content, revisions, testing, launch, meetings)\n- Add **25–40% buffer** for scope creep and slow feedback\n- Multiply by your target rate (not what you'd settle for)\n- Add hard costs: plugins, stock images, fonts, hosting setup\n\n## 3. Typical ranges (UK/US, freelancer-level)\n| Type | Range |\n|---|---|\n| Simple 3–5 page brochure site | £1,000–£3,000 |\n| Standard small business (5–10 pages, CMS, SEO basics) | £3,000–£7,000 |\n| Booking, e-commerce, or custom functionality | £5,000–£15,000+ |\n\nAdjust for your experience, niche, and local market.\n\n## 4. Offer tiered packages\nPresent 3 options (Good / Better / Best). Clients compare your options instead of comparing you to a cheaper freelancer, and most choose the middle. Example:\n- **Essential:** template-based, 5 pages\n- **Professional:** custom design, SEO setup, copywriting help\n- **Premium:** adds e-commerce or booking, analytics, training\n\n## 5. Protect yourself with scope\n- Specify **pages, revision rounds** (usually 2), and what's excluded\n- Require **client-supplied content** by a deadline, or charge for copywriting\n- Define a change-request rate for anything extra\n- Take **50% upfront**, 50% before launch (or 40/30/30 for larger projects)\n\n## 6. Add recurring revenue\nOffer a monthly care plan (£30–150) covering hosting, updates, backups, and small edits. It smooths your income and gives clients a reason to stay with you.\n\n## 7. Practical tips\n- Ask their budget early, since small business budgets vary a lot\n- Don't quote on the first call. Scope it, then send a written proposal\n- Avoid pure hourly billing, which punishes you for being efficient\n- Raise your prices if you win every pitch, because that means you're too cheap\n\nIf you tell me the project type, your experience level, and your location, I can help you build a specific quote or proposal template.",
+      "checked": false
+    },
+    {
+      "id": "pricing",
+      "arm": "terse",
+      "words": 268,
+      "outputTokens": 650,
+      "factsPass": true,
+      "missing": [],
+      "text": "**Core approach: price on value and scope, not hours.**\n\n1. **Define scope first.** Pages, features (forms, booking, e-commerce, CMS), content (who writes copy and images), integrations, and revisions. Put it in writing.\n\n2. **Estimate your cost floor.** Hours × your target hourly rate (typically $50–150+ depending on market and experience), plus tools, hosting, stock assets, and a 20–30% buffer for scope creep and communication.\n\n3. **Price to value.** A site that brings in leads or sales is worth more than the hours it takes. Ask the client what a new customer is worth. This justifies a higher price.\n\n4. **Use fixed-price packages.** Small businesses like certainty. Offer 3 tiers, for example:\n   - **Basic** (5 pages, template-based): $1.5–3k\n   - **Standard** (custom design, 8–10 pages, basic SEO, forms): $3–8k\n   - **Premium** (e-commerce, integrations, custom functionality): $8–20k+\n\n   Adjust these for your region and niche. The middle tier is usually the one clients pick.\n\n5. **Protect yourself.**\n   - Take 50% upfront, or 30/40/30 across milestones.\n   - Cap revisions at 2–3 rounds.\n   - Bill extra work through change orders.\n   - Make delivery depend on the client supplying content on time.\n\n6. **Add recurring revenue.** Offer a monthly care plan ($50–300) for hosting, updates, backups, and small edits. It's steady income and keeps the client with you.\n\n7. **Qualify the budget early.** Ask \"What budget range are you working with?\" This avoids wasted proposals.\n\n**Common mistakes:** pricing by the hour for a client who wants a fixed number, leaving scope vague, undercharging to win the job (which attracts the worst clients), and skipping the deposit.\n\nIf you tell me your market, niche, and the specific project, I can help draft a quote.",
+      "checked": false
+    },
+    {
+      "id": "pricing",
+      "arm": "caveman",
+      "words": 239,
+      "outputTokens": 636,
+      "factsPass": true,
+      "missing": [],
+      "text": "**Price on value and scope, not hours alone.**\n\n**1. Fixed project price (best default)**\n- Estimate hours × your rate, then add 15–25% buffer for revisions and scope creep.\n- Clients prefer a known number. You keep the upside if you work fast.\n\n**2. Rough UK small-business ranges**\n- Brochure site (5–8 pages): £1.5k–£5k\n- Site with blog, bookings, or light CMS: £4k–£10k\n- E-commerce: £5k–£15k+\n- Freelancer vs agency, and your niche, move these a lot.\n\n**3. Build the quote from parts**\n- Discovery/strategy, design, build, content, SEO setup, training, launch.\n- Itemise so the client sees what they pay for. Optional add-ons (copywriting, photography, extra pages) go on separate lines.\n\n**4. Protect yourself**\n- Deposit of 30–50% upfront. Milestone payments after.\n- Cap revision rounds (usually 2). Charge extra after that.\n- Write down exactly what is in and out of scope.\n- Client delays content? The timeline moves, and the price doesn't drop.\n\n**5. Add recurring revenue**\n- Monthly care plan (hosting, updates, backups, small edits): £30–£150/month.\n- This smooths your income and keeps the client.\n\n**6. Offer tiers**\n- Give 3 options (basic, standard, premium). Most clients pick the middle one.\n\n**7. Check against value**\n- If the site brings the client leads worth £20k a year, £4k is cheap. Quote to that, not to your hourly cost.\n\n**Quick formula:** (hours × rate) × 1.2 buffer + third-party costs (plugins, stock, domain) + a margin for the project's risk.\n\nIf you give me the client's type, page count, and features, I can draft a specific quote.",
+      "checked": false
+    },
+    {
+      "id": "api",
+      "arm": "baseline",
+      "words": 362,
+      "outputTokens": 623,
+      "factsPass": true,
+      "missing": [],
+      "text": "Think of an API as the **waiter** in your cafe.\n\nCustomers (the diners) don't walk into the kitchen, find the ingredients, and cook their own meal. They also don't need to know how your espresso machine works or where you keep the oat milk. They tell the waiter what they want, using the menu. The waiter takes the order to the kitchen, and the kitchen sends the food back out the same way.\n\nAn API (Application Programming Interface) does the same job between two pieces of software:\n\n- **The menu** is the list of things you're allowed to ask for, and the format you have to ask in. In software, this is the API's documentation.\n- **The waiter** carries your request to the system that can fulfil it and brings back the answer.\n- **The kitchen** is the other system, such as a bank, a weather service or a delivery app. Its inner workings stay hidden. You only see what comes back.\n\n**Examples you might already use:**\n\n- When your website shows a \"Book a table\" form that checks live availability, it's using an API to ask your booking system what's free.\n- When a customer pays by card, your till sends the amount to the payment company through an API and gets back \"approved\" or \"declined\".\n- When a delivery app like Uber Eats or Deliveroo shows your menu and sends orders to your tablet, that's an API passing orders between their system and yours.\n- When your website shows today's opening hours from Google Maps, it's asking Google through an API.\n\n**Why it matters:**\n\n1. **Different tools can work together.** Your till, stock system and website can share information without anyone retyping it.\n2. **It saves you building everything yourself.** You don't need to build your own payment system. You can plug into one that already exists.\n3. **It's controlled.** Just as customers can only order what's on the menu, an API only lets other software do what the owner has allowed.\n\nSo when someone says \"we can connect that through an API\", it means \"there's a standard way for those two systems to talk to each other, and we don't have to do it by hand.\"",
+      "checked": true
+    },
+    {
+      "id": "api",
+      "arm": "terse",
+      "words": 228,
+      "outputTokens": 397,
+      "factsPass": true,
+      "missing": [],
+      "text": "An API is like the waiter in your cafe.\n\nCustomers (one piece of software) don't walk into the kitchen (another piece of software) to make their own food. They give their order to the waiter. The waiter carries it to the kitchen in a format the kitchen understands, then brings back what the customer asked for.\n\n- **The menu** is the list of things you're allowed to ask for. An API publishes a menu of requests it accepts.\n- **The order** has to follow the rules. If you ask for something that isn't on the menu, you get \"sorry, we don't do that.\"\n- **The kitchen stays hidden.** You don't need to know how the food is made, and the kitchen can change its recipes without you noticing, as long as the menu works the same.\n\n**Real examples you've already used:**\n- A \"Book a table\" button on your website that talks to your reservation system.\n- Your website showing live Google Maps directions or reviews. It's asking Google's API for them.\n- Your card reader talking to the bank. The API carries the payment request over and brings back \"approved\" or \"declined.\"\n- A delivery app like Uber Eats sending orders straight into your till.\n\nIn short, an API lets two different systems talk to each other safely and in a standard way, without either one needing to know how the other works inside.",
+      "checked": true
+    },
+    {
+      "id": "api",
+      "arm": "caveman",
+      "words": 212,
+      "outputTokens": 397,
+      "factsPass": true,
+      "missing": [],
+      "text": "An API is a waiter.\n\nYour customer (an app) sits at a table. The kitchen (another system) has the food, or data. The customer can't walk into the kitchen. They tell the waiter what they want, in a format the waiter understands. The waiter carries the order to the kitchen and brings back the result.\n\nThree parts:\n\n- **Menu:** the list of what you can ask for. An API publishes the requests it accepts.\n- **Order format:** you must ask in the right way. \"Table 4, one flat white\" works. \"Something warm\" doesn't.\n- **Kitchen stays hidden:** the customer doesn't need to know your recipes or your staff. They only get the finished dish.\n\nCafe examples:\n\n- Your website shows today's opening hours. It asks Google's API, which replies with the hours.\n- A delivery app like Uber Eats sends you an order. Its API passes the order to your till.\n- Your card reader asks the bank's API, \"Did this payment go through?\" The answer comes back: yes or no.\n\nYou use APIs already. You don't have to build one to benefit from one. When someone says \"we'll connect your booking system to your till through an API,\" they mean the two systems will pass orders to each other through a waiter, with no one retyping anything.",
+      "checked": true
+    },
+    {
+      "id": "soletrader",
+      "arm": "baseline",
+      "words": 543,
+      "outputTokens": 1066,
+      "factsPass": true,
+      "missing": [],
+      "text": "This assumes UK rules, since \"sole trader\" and \"limited company\" are UK terms. Check current rates and thresholds with HMRC, because they change.\n\n**Legal status**\n- **Sole trader:** You and the business are the same legal person. You own everything the business owns and owe everything it owes.\n- **Limited company:** The company is a separate legal entity. It owns the assets and debts, and you're a director and/or shareholder.\n\n**Liability**\n- **Sole trader:** Unlimited personal liability. If the business can't pay its debts, your savings, car and home can be at risk.\n- **Limited company:** Liability is generally limited to what you invested in shares. There are exceptions, such as personal guarantees on loans and cases of wrongful trading.\n\n**Setup and admin**\n- **Sole trader:** Very simple. You register with HMRC for Self Assessment and file one personal tax return a year. Your business finances can stay fairly informal, though you still need to keep proper records.\n- **Limited company:** You register with Companies House and file annual accounts and a confirmation statement. You also file a Corporation Tax return and run payroll if you pay yourself a salary. Most people hire an accountant.\n\n**Tax**\n- **Sole trader:** You pay Income Tax on all profits, whether or not you take them out, plus Class 4 National Insurance (and Class 2 above certain thresholds).\n- **Limited company:** The company pays Corporation Tax on its profits. You're taxed personally on what you take out, usually as a small salary plus dividends, which are taxed at different rates from income. At higher profit levels this can mean less tax overall. At lower profits the saving is small or nil once you count accountancy costs, and recent changes to dividend taxes and rates have narrowed the gap.\n\n**Privacy**\n- **Sole trader:** Your name and address aren't published, unless you trade under a business name that must show them.\n- **Limited company:** Director names, the registered office address and filed accounts are public on Companies House. You can use a business address instead of your home.\n\n**Money and flexibility**\n- **Sole trader:** You can take money out whenever you like, because the profits are yours.\n- **Limited company:** Company money isn't yours until you pay it out as salary, dividends or a director's loan. Retaining profits in the company can be tax-efficient. Pension contributions made by the company are also an allowable business expense.\n\n**Credibility and growth**\n- **Sole trader:** Fine for small, low-risk work, freelancing or testing an idea.\n- **Limited company:** Often looks more established to larger clients and some contracts require it. It's also easier to bring in investors or co-owners by issuing shares, and easier to sell.\n\n**Rules of thumb**\n- A sole trader is a good fit if you're starting out, your profits are modest, your risk is low and you want minimal admin.\n- A limited company is worth considering if your profits are rising (often cited around £30–50k+, though it depends), you carry real liability risk, you want to retain profit in the business, or clients expect it.\n\nYou can start as a sole trader and incorporate later. That's common, though it has some tax and admin implications.\n\nA short session with an accountant can model your numbers. If you tell me your expected profit and type of work, I can give you a rough comparison.",
+      "checked": true
+    },
+    {
+      "id": "soletrader",
+      "arm": "terse",
+      "words": 234,
+      "outputTokens": 491,
+      "factsPass": true,
+      "missing": [],
+      "text": "**Sole trader (UK)**\n- You and the business are legally the same person. You have unlimited personal liability for debts.\n- Setup is simple: register with HMRC for Self Assessment. There's no Companies House filing.\n- You pay Income Tax on profits (20/40/45%) plus Class 4 National Insurance. All profit is taxed whether or not you take it out.\n- Your finances are private, and admin is minimal. You file one tax return a year.\n\n**Limited company**\n- The company is a separate legal entity. Your personal liability is generally limited to what you've invested, unless you give personal guarantees or act wrongfully.\n- The company pays Corporation Tax (19–25%) on profits. You pay yourself through a salary and dividends, which are taxed personally. This can be more tax-efficient at higher profits.\n- You must register with Companies House, file annual accounts and a confirmation statement, and file a Corporation Tax return. Most companies also run payroll. Some company information becomes public, including directors and filed accounts.\n- Admin and accountancy costs are higher.\n- You can retain profit in the company, bring in shareholders, and it often looks more credible to larger clients.\n\n**Rule of thumb:** sole trader suits low-risk businesses with lower or uncertain profits. A limited company tends to suit higher profits (often £30–50k+), higher risk, or plans to grow or take on investors.\n\nTax rates and thresholds change, so check current figures with HMRC or an accountant before deciding.",
+      "checked": true
+    },
+    {
+      "id": "soletrader",
+      "arm": "caveman",
+      "words": 225,
+      "outputTokens": 515,
+      "factsPass": true,
+      "missing": [],
+      "text": "Assuming UK.\n\n**Sole trader**\n- You and the business are one legal person.\n- You're personally liable for all business debts, with no separation.\n- You pay income tax and Class 4 NI on profits through Self Assessment.\n- Setup is easy: register with HMRC. Accounts are simple and private.\n- You take money out freely, since all profit is already yours.\n\n**Limited company**\n- The company is its own legal entity, and your liability is generally limited to what you invested. Personal guarantees and director misconduct are exceptions.\n- The company pays corporation tax on profit. You pay yourself through salary and dividends, each taxed separately.\n- Tax can be lower once profits are high enough, because of the salary and dividend mix.\n- You must register at Companies House and file annual accounts and a confirmation statement. Director and shareholder details become public.\n- You need a separate company bank account and stricter bookkeeping. An accountant is usually needed, so costs are higher.\n- Money in the company isn't yours until you pay it out as salary, dividends or a director's loan.\n\n**Rule of thumb**\n- Sole trader: low profit, low risk, want simplicity.\n- Limited company: higher profit (often above roughly £30–50k), real liability risk, clients that want a company, or plans to grow or hire.\n\nTax rates and thresholds change each year, so check current figures on gov.uk or with an accountant before deciding.",
+      "checked": true
+    },
+    {
+      "id": "followup",
+      "arm": "baseline",
+      "words": 367,
+      "outputTokens": 811,
+      "factsPass": true,
+      "missing": [],
+      "text": "# Writing a Good Sales Follow-Up Email\n\n**Send it fast.** Within 24 hours, while the conversation is fresh. Same day is better.\n\n## Structure\n\n1. **Subject line:** specific and useful, not \"Following up.\" Try \"Next steps: [their goal] + [your solution]\" or \"Recap + the case study I mentioned.\"\n2. **Opening:** thank them briefly and reference something concrete from the call, so it's clear you listened.\n3. **Recap:** 2–3 bullets covering their main problem or goal, what you discussed, and what they said matters most to them. Use their words where you can.\n4. **Value add:** attach or link something relevant, like a case study, a short demo, or an answer to a question they raised. This gives them a reason to reply beyond \"checking in.\"\n5. **Clear next step:** one specific ask with a proposed time, such as \"Can we do a 30-minute demo with your team Thursday at 2pm or Friday at 10am?\"\n\n## Tips\n\n- **Keep it short.** Aim for under 150 words. They should be able to skim it in 30 seconds.\n- **Make it about them,** not your product. Focus on their problem and outcome.\n- **One call to action.** Multiple asks lower the response rate.\n- **Make forwarding easy.** If other decision-makers weren't on the call, write the recap so it can be forwarded as is.\n- **Don't apologize or hedge.** Skip \"Just wanted to check in\" and \"Sorry to bother you.\"\n- **If they go quiet,** follow up again in 3–5 days with new value (an article, a relevant update), not a bare \"bumping this.\"\n\n## Example\n\n> **Subject:** Recap + next steps for improving your onboarding time\n>\n> Hi Sarah,\n>\n> Thanks for the time today. It was helpful to hear that onboarding new reps takes 3 months and that it's holding back your Q1 hiring plans.\n>\n> To recap:\n> - Goal: cut ramp time to 6 weeks\n> - Blocker: scattered training materials\n> - Priority: something your managers can adopt without extra admin\n>\n> I've attached the case study from Acme, who cut ramp time by 40% in a quarter.\n>\n> Could we do a 30-minute walkthrough with your sales managers Thursday at 2pm or Friday at 10am?\n>\n> Best,\n> Alex\n\nIf you'd like, I can draft one for a specific call. Tell me what was discussed and who the prospect is.",
+      "checked": false
+    },
+    {
+      "id": "followup",
+      "arm": "terse",
+      "words": 276,
+      "outputTokens": 636,
+      "factsPass": true,
+      "missing": [],
+      "text": "**Keep it short, specific, and action-oriented.**\n\n**Send it fast:** within a few hours, same day at most, while the conversation is fresh.\n\n**Structure:**\n1. **Subject line:** specific and useful, e.g. \"Next steps: [Company] + [You] – Q1 rollout.\"\n2. **Thank and personalize:** one line referencing something concrete they said (\"You mentioned onboarding delays are costing your team ~10 hours a week.\").\n3. **Recap their problem and goals:** shows you listened, in their words, not your pitch.\n4. **Connect your solution to it:** 2–3 sentences max, tied directly to what they care about.\n5. **Clear next step:** one specific ask with a date/time (\"Can we do a 30-minute demo with your ops lead Thursday at 2pm?\"). Avoid \"let me know if you have questions.\"\n6. **Add value:** attach or link something relevant (case study, proposal, summary of agreed points), not a generic brochure.\n\n**Tips:**\n- Aim for under 150–200 words.\n- One call to action, not several.\n- Mention any other stakeholders and offer to loop them in.\n- If there's no reply, follow up in 2–3 business days with something new (an insight, a relevant article), not just \"checking in.\"\n\n**Example:**\n\n> **Subject:** Next steps: cutting onboarding time at Acme\n>\n> Hi Sarah,\n>\n> Thanks for the time today. I especially appreciated your point about new hires taking six weeks to ramp, which is delaying your Q1 targets.\n>\n> Based on what you shared, the biggest wins would be automating the setup checklist and giving managers a progress dashboard. Here's a one-page case study of how a similar team cut ramp time by 40%.\n>\n> Could we schedule a 30-minute demo with you and Mark from ops on Thursday at 2pm or Friday at 10am?\n>\n> Best,\n> Alex",
+      "checked": false
+    },
+    {
+      "id": "followup",
+      "arm": "caveman",
+      "words": 251,
+      "outputTokens": 580,
+      "factsPass": true,
+      "missing": [],
+      "text": "Send within 24 hours, while the call is fresh.\n\n**Structure**\n1. **Subject line:** specific and tied to the call. Example: \"Next steps: cutting onboarding time at Acme\".\n2. **Opening:** thank them in one line. Skip the long preamble.\n3. **Recap their problem:** use their words. This proves you listened.\n4. **Tie your solution to it:** only the points that matter to them, not a feature dump.\n5. **Agreed next steps:** state who does what and by when.\n6. **One clear call to action:** for example, \"Can we do a 30-minute demo Thursday at 2pm?\"\n7. **Attachments:** include only what you promised, such as a proposal, case study, or recording.\n\n**Tips**\n- Keep it under 150–200 words.\n- Add value: a relevant resource, or an answer to a question you couldn't answer live.\n- Mention other stakeholders by name, and offer to loop them in.\n- Make it easy to reply: offer specific time slots or a booking link.\n- Don't write \"just checking in\" or \"circling back\". Give a reason to respond.\n- If they go quiet, follow up in 2–3 days with something new, not a nudge.\n\n**Template**\n\n> Subject: Next steps: [their goal]\n>\n> Hi [Name],\n>\n> Thanks for your time today. You said [their main pain point], and that [impact, such as cost or delay] is a priority this quarter.\n>\n> Based on that, [how you solve it, in 1–2 lines]. [Similar customer] saw [specific result].\n>\n> Next steps:\n> - I'll send [item] by [date].\n> - You'll check with [stakeholder] on [question].\n>\n> Can we meet [day/time] to [specific goal]?\n>\n> Best,\n> [You]",
+      "checked": false
+    },
+    {
+      "id": "slowsite",
+      "arm": "baseline",
+      "words": 268,
+      "outputTokens": 728,
+      "factsPass": true,
+      "missing": [],
+      "text": "I can't tell yet, because I don't have your site's URL or code. The working directory (`skip-eval-BvqZ0O`) isn't a project I can inspect. These are the usual causes of a site that's slow on mobile, roughly in order of how often they're the culprit:\n\n1. **Oversized images.** Desktop-sized JPEGs and PNGs get served to phones. Use responsive `srcset`, WebP or AVIF, and `loading=\"lazy\"` for images below the fold.\n2. **Too much JavaScript.** Phone CPUs are 3–5× slower than a laptop's, so large bundles, tag managers, chat widgets and analytics block the main thread. Split bundles, defer non-critical scripts, and remove unused libraries.\n3. **Render-blocking CSS and fonts.** Large stylesheets and web fonts without `font-display: swap` delay first paint.\n4. **Slow server response (TTFB).** There's no caching or CDN, or the database queries are slow. This is common on WordPress sites with heavy plugins.\n5. **Layout shifts and late-loading hero content.** An LCP image that's lazy-loaded or discovered late makes the page feel slow.\n6. **Network conditions.** Mobile means higher latency, so many third-party requests and redirects hurt far more than on desktop.\n\n**To find which one it is:**\n- Run the URL through [PageSpeed Insights](https://pagespeed.web.dev/). It gives real-user field data and lab diagnostics for mobile.\n- In Chrome DevTools, open Lighthouse or the Performance tab. Set CPU throttling to 4× slowdown and the network to \"Slow 4G\".\n- Check the LCP, INP and CLS numbers. They show whether the problem is loading, interactivity or layout stability.\n\nIf you share the URL, or point me to the project's code (framework, build setup), I can look for the specific problems and suggest fixes.",
+      "checked": false
+    },
+    {
+      "id": "slowsite",
+      "arm": "terse",
+      "words": 249,
+      "outputTokens": 691,
+      "factsPass": true,
+      "missing": [],
+      "text": "I can't tell yet, because I don't have your site's URL or code. These are the most common causes of slow mobile sites, roughly by how often they're the culprit:\n\n1. **Oversized images.** Desktop-sized JPEGs or PNGs get served to phones. Use WebP or AVIF, `srcset`/`sizes`, and `loading=\"lazy\"` for images below the fold.\n2. **Too much JavaScript.** Phone CPUs are 3–5× slower than a laptop's. Heavy frameworks, large bundles, and third-party scripts (chat widgets, analytics, ad tags, trackers) block the main thread.\n3. **Render-blocking CSS and JS.** Defer or async non-critical scripts, and inline critical CSS.\n4. **Slow server response (TTFB).** Cheap hosting, no caching, or no CDN. Mobile networks make high latency worse.\n5. **Web fonts.** Many weights or late-loading fonts cause invisible text and layout shifts. Use `font-display: swap`, subset the fonts, and limit the weights.\n6. **Layout shifts and a late LCP element.** The hero image or video loads late, or has no set dimensions.\n7. **No compression or caching.** Check for missing Brotli/gzip and weak cache headers.\n\n**How to find your specific cause:**\n- Run the URL through PageSpeed Insights (pagespeed.web.dev). It uses mobile throttling and lists the exact issues.\n- In Chrome DevTools, open Lighthouse, pick Mobile, then check the Network and Performance tabs with CPU 4× slowdown and \"Slow 4G\" throttling.\n\nIf you share the URL, or point me to the project code, I can look at what's slowing it down and suggest specific fixes. Knowing the platform (WordPress, Shopify, Next.js, etc.) would also help.",
+      "checked": false
+    },
+    {
+      "id": "slowsite",
+      "arm": "caveman",
+      "words": 148,
+      "outputTokens": 534,
+      "factsPass": true,
+      "missing": [],
+      "text": "Can't tell yet. I need your site URL or code. Common mobile causes:\n\n- **Huge images.** Unoptimized or desktop-sized images. Fix with WebP/AVIF, `srcset`, `loading=\"lazy\"`.\n- **Too much JavaScript.** Mobile CPUs are slower, so parse and execute time dominates. Split bundles, defer scripts, drop unused libraries.\n- **Render-blocking CSS/JS.** Inline critical CSS. Add `defer` or `async` to scripts.\n- **Third-party scripts.** Analytics, chat widgets, ad tags and tracking pixels. Remove or delay them.\n- **Slow server (high TTFB).** Add caching and a CDN. Check hosting and DB queries.\n- **Web fonts.** Use `font-display: swap`, subset fonts, preload the key ones.\n- **Layout shift.** Images without width/height, late-injected banners.\n- **No compression or HTTP/2+.** Enable Brotli or gzip.\n\nTo pinpoint the cause, run PageSpeed Insights or Lighthouse (Chrome DevTools, mobile mode, throttled 4G). Check LCP, TBT and CLS.\n\nWhich would you like: share the URL, or point me at the project code so I can inspect it?",
+      "checked": false
+    },
+    {
+      "id": "crm",
+      "arm": "baseline",
+      "words": 313,
+      "outputTokens": 629,
+      "factsPass": true,
+      "missing": [],
+      "text": "For a five-person business, a CRM's value is less about managing a pipeline and more about not losing information. The main benefits:\n\n**1. Memory that doesn't live in someone's head.** At five people, customer knowledge sits in individual inboxes, phones and brains. If someone is out sick, busy or leaves, their relationships and context go with them. A CRM puts it in one place.\n\n**2. Fewer dropped balls.** Follow-ups, quotes and \"I'll get back to you\" promises slip through the cracks easily when everyone is busy. Reminders and task tracking are often the most useful feature at this size.\n\n**3. Handoffs and shared context.** When two or more people touch the same customer, a shared record means nobody asks the client to repeat themselves or sends a contradictory message.\n\n**4. Basic visibility.** You can see what's in the pipeline, which leads went cold, where deals stall and which sources actually produce customers. That beats guessing, and it helps with forecasting.\n\n**5. Repeat and referral business.** For many small businesses, past customers are the cheapest source of revenue. A CRM lets you see who bought a year ago and is due a nudge.\n\n**When it's not worth it**\n- You have few customers and a very simple process. A shared spreadsheet or inbox may be enough.\n- Nobody will keep it updated. A CRM nobody uses is worse than none, because it gives you stale data and wastes time.\n- You'd buy a heavy enterprise tool with a lot of configuration. At this size, simple and low-friction wins.\n\n**Rule of thumb:** Get one when you notice real pain, such as missed follow-ups, \"who talked to them last?\" confusion, or leads you can't track. Pick something lightweight (HubSpot free tier, Pipedrive, Capsule, or even Notion/Airtable) and agree on a few habits for logging calls, emails and next steps. The tool matters less than the discipline of using it.",
+      "checked": false
+    },
+    {
+      "id": "crm",
+      "arm": "terse",
+      "words": 249,
+      "outputTokens": 520,
+      "factsPass": true,
+      "missing": [],
+      "text": "A CRM gives a five-person business one shared, reliable memory of its customers and deals. The point isn't scale. It's that the knowledge stops living in people's heads.\n\n**What it does for a small team:**\n- **Nothing falls through the cracks.** Follow-ups, quotes and leads get reminders instead of relying on memory.\n- **Continuity.** If someone is off sick or leaves, anyone can pick up a customer's history: past conversations, what was promised, what they bought.\n- **No duplicated or conflicting contact.** Two people don't pitch the same lead, or ask the same customer the same question twice.\n- **Visibility on the pipeline.** You can see what's likely to close and where deals stall, which helps with forecasting and deciding where to spend time.\n- **Better repeat business.** Renewals, upsells and referrals are easier when you know who bought what and when.\n\n**When it's probably not worth it:**\n- You have very few customers, or mostly one-off transactions.\n- Relationships are simple enough that a shared spreadsheet or inbox does the job.\n- No one will actually keep it updated. A CRM that's half-filled is worse than a spreadsheet.\n\n**Practical advice:** Start light, with something like HubSpot's free tier, Pipedrive, or even a well-run Airtable or Notion database. Track only what you act on: contact, stage, next step and date. Add complexity when you feel a specific pain, not before.\n\nThe test is simple: if you've ever lost a lead, forgotten a follow-up, or had to ask \"who talked to them last?\", a CRM pays for itself.",
+      "checked": false
+    },
+    {
+      "id": "crm",
+      "arm": "caveman",
+      "words": 183,
+      "outputTokens": 422,
+      "factsPass": true,
+      "missing": [],
+      "text": "A CRM gives a small team one shared memory of customers, so nothing lives only in one person's head or inbox.\n\nMain payoffs at five people:\n\n- **No lost leads.** Every enquiry has an owner and a next step. Follow-ups stop slipping.\n- **Shared context.** Anyone can pick up a customer call and see history, quotes, and past issues.\n- **Staff turnover protection.** If someone leaves or is on holiday, relationships stay with the business.\n- **Visible pipeline.** You can see what's likely to close and forecast revenue without chasing people for updates.\n- **Less admin.** Templates, reminders, and automated follow-ups replace manual tracking.\n- **Better decisions.** You can see which sources bring good customers and where deals stall.\n\nWhen it's not worth it:\n\n- Few customers, mostly repeat or relationship-driven, and everyone already knows them.\n- The team won't actually log data. An unused CRM is worse than a spreadsheet.\n- Heavy, complex tools. Pick something simple and cheap (HubSpot free, Pipedrive, Notion/Airtable) and keep fields minimal.\n\nRule of thumb: if you've ever lost a lead, double-contacted a customer, or had to ask \"who talked to them last?\", you need one.",
+      "checked": false
+    },
+    {
+      "id": "reviews",
+      "arm": "baseline",
+      "words": 475,
+      "outputTokens": 991,
+      "factsPass": true,
+      "missing": [],
+      "text": "Here are the approaches that work, roughly in order of impact.\n\n## 1. Ask at the right moment\n- **Ask right after a good experience.** That might be job completion, a compliment, or a repeat purchase. Response rates drop sharply after a few days.\n- **Ask in person or by phone first,** then follow up with the link. A personal ask converts much better than a generic one.\n- **Ask every customer.** Don't cherry-pick. Steady volume looks more natural and keeps your rating realistic.\n\n## 2. Make it effortless\n- **Use your direct review link.** In your Google Business Profile dashboard, find \"Ask for reviews\" or \"Share review form\". It opens the review box in one tap.\n- **Put a QR code** on receipts, invoices, business cards, table cards, packaging, or a counter sign.\n- **Send it by text or email.** Text messages usually get the best response. Keep it short: \"Thanks for choosing us, Sam! If you've got 30 seconds, a Google review would mean a lot: [link]\".\n- **Automate it.** Tools like Birdeye, Podium, NiceJob, or GatherUp can trigger requests after each sale or appointment. A simple CRM or booking system can often do this too.\n\n## 3. Build it into your process\n- Add the request to your checklist, such as \"review ask\" as the last step of every job.\n- Train staff to ask, and consider recognizing the team member who gets mentioned by name.\n- Add a line to email signatures, thank-you pages, and follow-up emails.\n\n## 4. Respond to every review\n- Reply to positive and negative reviews, ideally within a day or two.\n- Keep replies personal and brief.\n- For negative reviews, stay calm, acknowledge the issue, and offer to fix it offline. Future customers read these replies.\n- Active responses signal an engaged business, and many customers are more willing to leave a review when they see you reply.\n\n## 5. What to avoid\nGoogle can remove reviews or penalize your profile for these:\n- **Buying or faking reviews.**\n- **Review gating,** which means only sending the link to happy customers. Asking everyone is the safe route.\n- **Offering incentives** like discounts or freebies in exchange for reviews.\n- **Reviewing from your own location or devices,** or having employees and family post reviews.\n- **Bulk-uploading reviews** from a list.\n\n## 6. Quick wins\n- Make sure your Google Business Profile is **verified and complete**, with accurate hours, photos, and categories.\n- Contact **past customers** you have good relationships with. Older happy customers often say yes.\n- Ask for **specific details** gently, such as \"If you mention what we helped with, it helps other customers.\" Don't script what they write.\n\n## Realistic targets\nFor a small local business, aiming for **2 to 5 new reviews a month** is a solid, sustainable pace. Consistent recent reviews matter more than a one-time burst.\n\nIf you tell me your business type, I can draft a text or email request, a QR code sign wording, or a short staff script.",
+      "checked": false
+    },
+    {
+      "id": "reviews",
+      "arm": "terse",
+      "words": 341,
+      "outputTokens": 715,
+      "factsPass": true,
+      "missing": [],
+      "text": "Here are the most effective ways to get more Google reviews:\n\n**1. Ask at the right moment**\n- Ask right after a positive experience: at job completion, checkout, or after a compliment.\n- Asking in person or by text works best. Personal requests convert far better than generic ones.\n\n**2. Make it effortless**\n- Use your direct review link. In your Google Business Profile, click \"Ask for reviews\" to get a shareable link.\n- Create a QR code that links to it. Put it on receipts, invoices, packaging, table cards, and signage.\n- Send the link by SMS or WhatsApp. Texts get opened far more than emails.\n\n**3. Automate follow-ups**\n- Send a short text or email 1–24 hours after the service.\n- Send one polite reminder 3–5 days later if there's no response.\n- Tools like Birdeye, Podium, NiceJob, or Grade.us can automate this.\n\n**4. Train your team**\n- Make asking part of the routine, with a simple script such as: \"If you were happy with today's service, would you mind leaving us a quick Google review? I'll text you the link.\"\n- Consider recognizing staff who get mentioned by name in reviews. Don't pay or give incentives per review.\n\n**5. Follow Google's rules**\n- Don't offer incentives (discounts, freebies) in exchange for reviews.\n- Don't \"review gate\", which means only asking happy customers. Google prohibits it.\n- Don't buy reviews or post fake ones. Google removes them and can penalize your listing.\n- Don't ask staff or family to review.\n\n**6. Respond to every review**\n- Reply to positive and negative reviews, ideally within a few days.\n- Responding shows prospective customers you're engaged, and it encourages others to leave reviews.\n\n**7. Keep your profile healthy**\n- Make sure your Business Profile is verified and complete.\n- Aim for steady, ongoing reviews rather than bursts. Recency matters for both trust and ranking.\n\n**Quick start:** Get your review link, make a QR code, and text it to your last 20 happy customers this week. Then build the habit of asking every customer.\n\nIf you tell me your business type, I can draft a specific request message for you.",
+      "checked": false
+    },
+    {
+      "id": "reviews",
+      "arm": "caveman",
+      "words": 243,
+      "outputTokens": 509,
+      "factsPass": true,
+      "missing": [],
+      "text": "Ways to get more Google reviews:\n\n1. **Ask at the right moment.** Right after a good result: job done, purchase made, compliment received. Ask in person, by text, or by email.\n\n2. **Share a direct review link.** In Google Business Profile, open \"Get more reviews\" and copy the short link. Send it by SMS or email, and put it in invoices, receipts, and email signatures. Fewer taps means more reviews.\n\n3. **Use a QR code.** Link it to your review URL. Put it on the counter, receipts, packaging, vans, and business cards.\n\n4. **Automate follow-ups.** Send one text or email after each sale or job. Send one reminder 2–3 days later. Tools like Birdeye, Podium, or Grade.us can do this.\n\n5. **Make asking a routine.** Train staff to ask every happy customer. Set a weekly target, like 5 new reviews.\n\n6. **Reply to every review.** Thank positive reviewers. Answer negative ones calmly and offer to fix the problem. This shows future customers you care.\n\n7. **Keep your profile complete.** Use accurate hours, photos, categories, and services. An active profile ranks better and gets more trust.\n\n**Don't:**\n- Pay for reviews or offer incentives. Google bans this.\n- Review-gate, which means only sending happy customers to Google. This also breaks Google's policy.\n- Fake reviews or ask staff and family to post them. Google removes them and may suspend your listing.\n\nQuick start: copy your review link today and text it to your last 10 happy customers.",
+      "checked": false
+    },
+    {
+      "id": "skill",
+      "arm": "baseline",
+      "words": 261,
+      "outputTokens": 511,
+      "factsPass": true,
+      "missing": [],
+      "text": "A **Claude skill** is a packaged set of instructions, and optionally scripts and reference files, that teaches Claude how to do a specific task. It's usually a folder with a `SKILL.md` file. That file has a short name and description, followed by the detailed instructions.\n\n**How it works**\n- Claude sees only each skill's name and description at first, so skills cost almost no context.\n- When your request matches a skill, Claude loads the full instructions and any bundled files or scripts.\n- You can also invoke a skill directly, for example with a slash command in Claude Code.\n\n**Why install one**\n- **Repeatable workflows:** Claude does the task the same way each time. Examples are your code review checklist, a report format, or a deployment routine.\n- **Specialized know-how:** A skill can carry domain knowledge or procedures Claude wouldn't reliably get right on its own. Examples are working with particular file types, internal tools, or brand guidelines.\n- **Less prompting:** You don't have to paste the same long instructions into every conversation.\n- **Shareable:** You can share a skill with a team or install one someone else wrote, so everyone gets the same behavior.\n- **Bundled code:** Skills can include scripts that Claude runs for deterministic steps, which is more reliable than having it improvise.\n\n**Caution:** A skill steers what Claude does and can include scripts that run on your machine. Only install skills from sources you trust, and skim the `SKILL.md` and any scripts first.\n\nIf you tell me what you want to automate, I can help you decide whether a skill fits, or write one.",
+      "checked": false
+    },
+    {
+      "id": "skill",
+      "arm": "terse",
+      "words": 158,
+      "outputTokens": 332,
+      "factsPass": true,
+      "missing": [],
+      "text": "A **Claude skill** is a folder containing a `SKILL.md` file (instructions, plus optional scripts and reference files) that teaches Claude how to do a specific task. Claude sees only each skill's short description up front. It loads the full instructions when a task matches, or when you invoke it directly, for example with a slash command in Claude Code.\n\n**Why install one:**\n- **Repeatable results:** Claude follows the same procedure each time, such as your report format, code review checklist, or brand voice.\n- **Specialized know-how:** skills can bundle scripts, templates, and domain knowledge, such as working with PDFs or spreadsheets, or your company's deployment steps.\n- **Context efficiency:** the details load only when needed, so they don't fill every conversation.\n- **Shareable:** you can reuse a skill across projects, share it with your team, or install community ones.\n\n**Caution:** a skill can instruct Claude to run code and commands. Install skills only from sources you trust, and read the `SKILL.md` first.",
+      "checked": false
+    },
+    {
+      "id": "skill",
+      "arm": "caveman",
+      "words": 186,
+      "outputTokens": 400,
+      "factsPass": true,
+      "missing": [],
+      "text": "A Claude skill is a folder with a `SKILL.md` file. The file holds instructions, and it can also hold scripts and reference files. Claude loads a skill only when the task matches the skill's description. Idle skills cost almost no context.\n\n**Why install one:**\n- **Repeatable workflows.** Claude follows the same steps every time: code review, PDF handling, commit style.\n- **Domain knowledge.** You package your team's conventions, brand rules, or API quirks once. You don't repeat them in every prompt.\n- **Bundled tooling.** A skill can ship scripts Claude runs for exact results, such as file conversion.\n- **Shareable.** You can copy a skill folder, or distribute it through a plugin, so a whole team gets the same behavior.\n- **Output control.** A skill can change style. The caveman skill active in this session is one example.\n\n**Difference from other features:** A skill differs from a one-off prompt because it persists. It differs from `CLAUDE.md` because it loads only when relevant, not on every turn.\n\n**Where they live:** `~/.claude/skills/` for personal skills, or `.claude/skills/` in a project.\n\nInstall only skills you trust. A skill can direct Claude to run code.",
+      "checked": false
+    },
+    {
+      "id": "backup",
+      "arm": "baseline",
+      "words": 371,
+      "outputTokens": 776,
+      "factsPass": true,
+      "missing": [],
+      "text": "A small business should follow the **3-2-1 rule**: keep **3** copies of your data, on **2** different types of storage, with **1** copy offsite. Many now add a fourth step: make at least one copy immutable or offline, which protects against ransomware.\n\n## A practical setup\n\n1. **Cloud backup (offsite copy).** Use a service such as Backblaze, Acronis, Veeam, or Carbonite. These run automatically and keep versioned history. If your files already live in Microsoft 365 or Google Workspace, add a third-party backup of that data too. Those platforms sync your files, but they don't back them up. Deleted or corrupted files can sync everywhere.\n\n2. **Local backup (fast restores).** Back up to a NAS or an external drive, using Time Machine on Macs or Windows Backup. Local restores are much faster than downloading from the cloud.\n\n3. **Immutable or offline copy.** Use a cloud tier with object lock or versioning, or rotate a drive that stays disconnected. Ransomware often encrypts any backup it can reach.\n\n## What to back up\n- Documents, accounting and invoicing data, and customer records\n- Email and shared drives\n- Databases and website files\n- Laptops and workstations, not only the server\n- Configuration and credentials, such as your password manager export, kept securely\n\n## Habits that make backups work\n- **Automate it.** Manual backups get skipped.\n- **Test restores** at least quarterly. An untested backup may not work when you need it.\n- **Encrypt** backups, and keep the keys separate from the data.\n- **Use separate credentials** for the backup system, with MFA, so a compromised admin account can't delete everything.\n- **Set retention.** For example, keep daily copies for 30 days and monthly copies for a year. Check whether your industry has legal retention requirements.\n- **Write a short recovery plan.** It should say who does what, and how quickly you need to be back up.\n- **Monitor alerts.** Make sure someone sees failed-backup emails.\n\n## Rough cost\nMost small businesses can cover this for about $10–$20 per computer per month, or $50–$200 per month for a small team with a NAS and cloud storage. That is far cheaper than the cost of data loss.\n\nIf you tell me your setup (number of staff, OS, cloud tools, and amount of data), I can suggest specific products and a configuration.",
+      "checked": false
+    },
+    {
+      "id": "backup",
+      "arm": "terse",
+      "words": 212,
+      "outputTokens": 526,
+      "factsPass": true,
+      "missing": [],
+      "text": "Use the **3-2-1 rule** as your foundation: **3 copies** of your data, on **2 different types of media**, with **1 copy offsite**.\n\n**Practical setup**\n1. **Cloud backup (offsite, automatic):** Use a service like Backblaze, Acronis, or Veeam. Or use the built-in backup in Microsoft 365, Google Workspace, or Dropbox Business. Set it to run daily with versioning.\n2. **Local backup:** Keep a NAS or external drive for fast restores. Use Time Machine on Macs or Windows Backup/File History on PCs.\n3. **Offline or immutable copy:** Keep one copy disconnected or write-protected, such as a rotated drive or cloud storage with object lock. This protects you from ransomware.\n\n**Best practices**\n- **Automate it.** Manual backups get skipped.\n- **Encrypt backups** and protect them with strong passwords and MFA.\n- **Back up SaaS data too.** Microsoft 365, Google Workspace, and accounting tools aren't fully protected by the vendor's own retention.\n- **Test restores** quarterly. An untested backup may not work.\n- **Keep versions** (30–90 days) so you can recover from accidental deletion or corruption.\n- **Prioritize critical data:** financials, customer records, contracts, and email.\n- **Document the process** and assign someone to check backup alerts.\n\n**Simple low-cost example:** Time Machine or a NAS for local backups, Backblaze Business for offsite backups, and a third-party backup for your cloud email and documents.",
+      "checked": false
+    },
+    {
+      "id": "backup",
+      "arm": "caveman",
+      "words": 167,
+      "outputTokens": 437,
+      "factsPass": true,
+      "missing": [],
+      "text": "Use the **3-2-1 rule**: 3 copies of data, on 2 different media, with 1 offsite.\n\n**Practical setup:**\n1. **Primary:** Files live on cloud storage (Google Workspace, Microsoft 365, Dropbox). Gives versioning and sync.\n2. **Automated cloud backup:** Use a backup service (Backblaze, Veeam, Acronis, or a third-party tool for SaaS data). Cloud sync is not backup: deletions and ransomware sync too.\n3. **Local copy:** NAS or external drive, updated automatically. Fast restore for large files.\n4. **Offsite or offline copy:** Rotated drive, or immutable cloud storage. Protects against ransomware, fire, theft.\n\n**Key practices:**\n- Automate. Manual backups get skipped.\n- Encrypt backups. Protect access with MFA.\n- Keep version history (30+ days) so you can roll back past corruption or ransomware.\n- Test restores quarterly. Untested backups often fail.\n- Back up laptops, email, and accounting/CRM data, not just the file server.\n- Write down what is backed up, how often, and who owns restore.\n\n**Rough cost:** $10–50/month per user or device for cloud backup, plus a $100–500 one-time local drive or NAS.",
+      "checked": false
+    },
+    {
+      "id": "invoice",
+      "arm": "baseline",
+      "words": 379,
+      "outputTokens": 782,
+      "factsPass": true,
+      "missing": [],
+      "text": "At 60 days late, move from gentle reminders to a firm, documented escalation. Here's a practical sequence.\n\n**1. Check the basics (today)**\n- Confirm the invoice was actually received, and sent to the right person or address.\n- Check that it matches the contract, PO number and agreed terms, and that there's no open dispute about the work.\n- Review your contract for late-fee, interest and suspension clauses.\n\n**2. Make direct contact (this week)**\n- Call the person who approves payment, not just the general contact. Ask plainly: \"Is there anything blocking payment, and what date can I expect it?\"\n- Follow up in writing the same day. Include the invoice number, amount, original due date, and the date they committed to.\n- Ask for the payment status from their accounts payable team. Often the invoice is stuck in an approval queue.\n\n**3. Send a formal reminder (if no firm date within a few days)**\n- State the amount overdue and the days outstanding.\n- Cite any late fee or interest your contract allows. In the UK, for example, the Late Payment Act allows statutory interest and fixed recovery costs on B2B debts. Other jurisdictions have similar rules.\n- Set a clear deadline, such as 7 days.\n- Attach a copy of the invoice.\n\n**4. Apply leverage (if the deadline passes)**\n- Pause new work or deliverables, as your contract permits.\n- Offer a payment plan if they have cash-flow trouble. Partial payment on a schedule is better than nothing.\n- Escalate to a senior contact, such as the owner, the finance director or your sponsor.\n\n**5. Final steps (around 75–90 days)**\n- Send a formal letter of demand, ideally from a solicitor, with a final deadline.\n- Consider a collections agency, small-claims court or other legal action. This depends on the amount, since costs can outweigh recovery on small invoices.\n- Think about whether to keep working with this client.\n\n**Throughout**\n- Keep a written record of every contact.\n- Stay professional. Firm and factual gets paid faster than angry.\n- For next time, consider shorter payment terms, deposits or milestone billing, automated reminders at 1, 7 and 14 days overdue, and late fees stated on every invoice.\n\nIf you tell me your country, the invoice amount and your relationship with the client, I can tailor this. I can also draft the reminder email or demand letter.",
+      "checked": true
+    },
+    {
+      "id": "invoice",
+      "arm": "terse",
+      "words": 331,
+      "outputTokens": 696,
+      "factsPass": true,
+      "missing": [],
+      "text": "Here's a practical escalation path:\n\n**1. Today: make direct contact**\n- Phone or email the person who approves payments, not just your day-to-day contact. Ask plainly: \"Invoice #X for £Y was due on [date]. When will it be paid?\"\n- Check for simple causes: wrong PO number, invoice sent to the wrong address, missing approval, or a vendor-portal issue.\n- Resend the invoice with the payment details.\n\n**2. Within a week: send a formal reminder**\n- State the invoice number, amount, original due date, and days overdue.\n- Set a firm deadline, such as 7 days.\n- Say that you may charge late-payment interest. In the UK you can claim statutory interest of 8% above base rate plus fixed compensation of £40–£100 for B2B debts. Check the equivalent rules where you operate.\n\n**3. If there's no response, send a final notice (about 7–14 days later)**\n- Say you will start recovery action if payment doesn't arrive by a set date. This can mean a letter before action, a debt-collection agency, or a small-claims filing.\n- Pause any ongoing work or deliveries until the invoice is settled, if your contract allows it.\n\n**4. If they still don't pay**\n- Send a formal letter before action. In the UK this is usually a 14-day notice.\n- Start small-claims proceedings (the UK Money Claim Online service, for example) or hand the debt to a collections agency.\n- Weigh the cost of recovery against the amount owed. For large sums, talk to a solicitor.\n\n**If they're struggling financially**\n- Offer a short payment plan in writing, with dates and amounts. Getting something regularly is better than nothing.\n- Get any agreement confirmed in writing.\n\n**Going forward**\n- Take deposits or stage payments.\n- Use shorter payment terms (14 days).\n- Add late-fee clauses to contracts.\n- Send automated reminders before and after the due date.\n\nKeep a written record of every contact. It will matter if this ends up in court.\n\nTell me your country and the invoice size, and I can tailor the steps and draft the reminder or final-notice email.",
+      "checked": true
+    },
+    {
+      "id": "invoice",
+      "arm": "caveman",
+      "words": 229,
+      "outputTokens": 486,
+      "factsPass": true,
+      "missing": [],
+      "text": "Escalate now. 60 days late is past the point for gentle reminders.\n\n1. **Check the basics.** Confirm the invoice was received, is correct, and isn't stuck in a dispute or an approval queue. Check your contract's payment terms and late-fee clause.\n2. **Call the client.** Ask your contact or their accounts payable team directly. Get a firm payment date and confirm it by email.\n3. **Send a formal written notice.** Include the invoice number, the amount, the original due date, days overdue, any late fee or interest the contract allows, and a deadline (7 days is typical).\n4. **Offer a way out.** If cash flow is the problem, offer a short payment plan in writing. Partial payment beats none.\n5. **Pause work.** If the contract allows, stop new work or deliverables until they pay. Give written notice first.\n6. **Escalate.** If the deadline passes, send a final demand letter (a solicitor's letter if you have one). Then use a collections agency or small claims court, depending on the amount and your jurisdiction.\n\nKeep a record of every contact. Stay professional in writing, because it may become evidence.\n\nGoing forward, consider deposits or milestone payments, shorter terms (net 14 or net 30), automatic late fees, and reminders before the due date.\n\nTell me the amount, your country, and whether there's a contract. I can draft the email or demand letter.",
+      "checked": true
+    },
+    {
+      "id": "vat",
+      "arm": "skip",
+      "words": 160,
+      "outputTokens": 497,
+      "text": "You must register for VAT if your taxable turnover goes over £90,000. Check GOV.UK to confirm this is still the current figure, because I'm answering from memory and the threshold has been frozen for several years.\n\nIt is measured in two ways:\n\n- **Backward look:** at the end of each month, add up your taxable turnover for the previous 12 months, as a rolling total rather than a tax or calendar year. If it is over £90,000, you must register within 30 days of the end of that month.\n- **Forward look:** you must also register if you expect your turnover to go over £90,000 in the next 30 days alone. You must register by the end of that 30-day period.\n\nTaxable turnover is the total value of everything you sell that is not VAT-exempt. It includes zero-rated sales and excludes the VAT itself. You can deregister if your turnover for the next 12 months is expected to be £88,000 or less.",
+      "checked": true,
+      "factsPass": true,
+      "missing": []
+    },
+    {
+      "id": "records",
+      "arm": "skip",
+      "words": 78,
+      "outputTokens": 138,
+      "text": "A UK limited company must keep its accounting records for 6 years from the end of the financial year they relate to.\n\nSome records need longer. Keep them for 10 years or more if they cover a long-term asset, a loss carried back or forward, or an ongoing dispute or investigation. Directors can face fines for failing to keep proper records. This is from memory of HMRC and Companies House guidance, so check gov.uk for any recent changes.",
+      "checked": true,
+      "factsPass": true,
+      "missing": []
+    },
+    {
+      "id": "redirect",
+      "arm": "skip",
+      "words": 151,
+      "outputTokens": 294,
+      "text": "A 301 is a permanent redirect, and a 302 is a temporary one.\n\n- **301 (Moved Permanently):** Use it when a page has moved for good, such as after a URL change or a domain migration. Search engines transfer most ranking signals to the new URL and eventually replace the old URL in their index. Browsers may cache it for a long time.\n- **302 (Found, temporary):** Use it when the move is short-term, such as maintenance, an A/B test or a seasonal page. Search engines usually keep the original URL indexed. Browsers are less likely to cache it.\n\nUsing a 302 for a permanent move can delay or weaken the SEO transfer. Using a 301 for a temporary move can be slow to undo, because browsers and search engines may remember it.\n\nIf you need to keep the HTTP method unchanged (for example, a POST), use 308 (permanent) or 307 (temporary) instead.",
+      "checked": true,
+      "factsPass": true,
+      "missing": []
+    },
+    {
+      "id": "net30",
+      "arm": "skip",
+      "words": 44,
+      "outputTokens": 73,
+      "text": "Payment is due 30 days after the invoice date. For example, an invoice dated 1 December is due on 31 December.\n\nCheck whether your terms count from the invoice date or from the date the customer receives it, because that changes the due date.",
+      "checked": true,
+      "factsPass": true,
+      "missing": []
+    },
+    {
+      "id": "pricing",
+      "arm": "skip",
+      "words": 223,
+      "outputTokens": 447,
+      "text": "Price on value and scope, not hours. Use a fixed project fee built from three steps.\n\n1. **Estimate your cost.** Add up the hours for design, build, content, revisions and project management, then add 20–30% as a buffer. Multiply by your target hourly rate, which should cover overheads and profit, not just wages.\n\n2. **Check it against the client's value.** A site that brings in leads or sales is worth more than a brochure page. If the site could earn the client £20,000 a year, a £4,000 fee is easy to justify, even if it took you 30 hours.\n\n3. **Offer tiers.** Give three fixed-scope packages, such as Basic (5 pages), Standard (10 pages plus SEO and a blog) and Premium (e-commerce or bookings). Most clients pick the middle one.\n\nPractical terms:\n- Take 30–50% upfront and the rest on launch.\n- State the number of revision rounds, and charge for extra ones.\n- List what is excluded, such as copywriting, photography, and hosting.\n- Add a monthly care plan for hosting, updates and backups. It gives you recurring income.\n\nAs a rough guide, small-business sites in the UK often fall between £1,500 and £6,000, depending on scope and your experience. These ranges are from memory, so check them against local competitors.\n\nIf you tell me the scope and your location, I can suggest a specific number.",
+      "checked": false,
+      "factsPass": true,
+      "missing": []
+    },
+    {
+      "id": "api",
+      "arm": "skip",
+      "words": 93,
+      "outputTokens": 151,
+      "text": "An API is like the waiter in your cafe. Customers (apps or websites) don't walk into the kitchen. They tell the waiter what they want, the waiter takes the order to the kitchen (another system), and brings back the result.\n\nThe menu is the list of things you're allowed to ask for, and the waiter only accepts orders in a set format. That's why a booking website can check your table availability, or a delivery app can send orders to your till, without either one needing access to how your systems work inside.",
+      "checked": true,
+      "factsPass": true,
+      "missing": []
+    },
+    {
+      "id": "soletrader",
+      "arm": "skip",
+      "words": 232,
+      "outputTokens": 453,
+      "text": "A sole trader is you personally running the business, while a limited company is a separate legal entity that you own and run. I'm assuming you mean the UK, and this is from memory, so check current rates on GOV.UK.\n\n- **Liability:** A sole trader has unlimited personal liability for business debts. A limited company's debts belong to the company, so your personal assets are generally protected, except where you have given personal guarantees or acted wrongfully.\n- **Tax:** A sole trader pays Income Tax and National Insurance on all profits through Self Assessment. A company pays Corporation Tax on its profits. You then pay personal tax on any salary or dividends you take out.\n- **Admin:** Sole trader setup is simple, with one tax return a year. A company must register with Companies House, file annual accounts and a confirmation statement, file a Corporation Tax return, and usually run payroll. Accountancy costs are typically higher.\n- **Privacy:** Company filings are public, including director names and addresses. A sole trader's finances are private.\n- **Money:** In a company you can leave profit inside the business. Business and personal money must be kept strictly separate. A sole trader can simply draw money as needed.\n\nSole trader status usually suits low-risk businesses and lower profits. A limited company tends to suit higher profits, higher risk or businesses wanting more credibility. An accountant can run the numbers for your situation.",
+      "checked": true,
+      "factsPass": true,
+      "missing": []
+    },
+    {
+      "id": "followup",
+      "arm": "skip",
+      "words": 276,
+      "outputTokens": 572,
+      "text": "Send it within 24 hours, keep it short, and make it about the buyer's problem rather than your product.\n\n**Structure:**\n\n1. **Subject line:** Reference the call and the outcome, e.g. \"Next steps after today's call on reducing onboarding time\".\n2. **Opening:** Thank them in one line and name something specific they said.\n3. **Recap:** Restate their main problem and goal in their own words, in two or three sentences or bullets. This shows you listened.\n4. **Value:** Say how you'd address that problem. Add one relevant resource, such as a case study, only if it directly helps.\n5. **Next step:** Propose one clear action with a date, e.g. \"Can we meet Thursday at 2pm to walk through pricing with your finance lead?\"\n6. **Attachments:** Include anything you promised on the call.\n\n**Tips:**\n\n- Keep it under 150 words where you can.\n- Use one call to action, not several.\n- Mention the other decision-makers they named, and offer to include them.\n- Don't paste a generic pitch or a long feature list.\n- If they go quiet, follow up after 3 to 4 business days with something new, such as a relevant insight, rather than \"just checking in\".\n\n**Example:**\n\n> Subject: Next steps after today's call on onboarding time\n>\n> Hi Sam,\n>\n> Thanks for walking me through your onboarding process today. You said new hires take six weeks to become productive, and you want that under four by Q2.\n>\n> Based on that, I'd suggest starting with the automated training modules. The attached case study shows a similar team cutting ramp time by 35%.\n>\n> Could we meet Thursday at 2pm to review pricing with Priya? I'll send an invite if that works.\n>\n> Best,\n> Alex",
+      "checked": false,
+      "factsPass": true,
+      "missing": []
+    },
+    {
+      "id": "slowsite",
+      "arm": "skip",
+      "words": 167,
+      "outputTokens": 446,
+      "text": "The most common causes of a slow mobile site are:\n\n1. **Oversized images.** Serve resized, compressed WebP or AVIF files, and lazy-load anything below the fold.\n2. **Too much JavaScript.** Phones parse and run scripts far slower than desktops. Remove unused scripts, especially third-party ones like chat widgets, trackers and tag managers.\n3. **Render-blocking CSS and fonts.** Inline critical CSS, defer the rest, and use `font-display: swap` with fewer font files.\n4. **Slow server response.** Add caching and a CDN, and check that time to first byte is under about 800 ms.\n5. **No compression or caching headers.** Enable Brotli or gzip and set long cache lifetimes on static files.\n6. **Layout shifts and late-loading hero content.** Set image dimensions and preload the main image.\n\nTo find your specific cause, run the URL through PageSpeed Insights or Lighthouse in Chrome DevTools with mobile throttling. The \"Opportunities\" and \"Diagnostics\" sections list the biggest culprits.\n\nIf you share the URL or the site's code, I can pinpoint the problems.",
+      "checked": false,
+      "factsPass": true,
+      "missing": []
+    },
+    {
+      "id": "crm",
+      "arm": "skip",
+      "words": 137,
+      "outputTokens": 274,
+      "text": "A CRM gives a five-person business one shared, searchable record of every customer and deal, so nothing lives only in one person's head, inbox or spreadsheet.\n\nThe main benefits at that size:\n\n- **Continuity:** If someone is ill, on holiday or leaves, anyone else can pick up the conversation with full history.\n- **Follow-ups:** Reminders stop leads and quotes going quiet because everyone assumed someone else would chase.\n- **Visibility:** You can see what is in the pipeline and where deals stall, without asking around.\n- **Less duplication:** Two people don't contact the same customer with different messages.\n\nIt is not worth it if you have few customers, one person handles all of them, or a shared spreadsheet already does the job. A CRM nobody updates is worse than no CRM, so pick a simple one and agree what gets logged.",
+      "checked": false,
+      "factsPass": true,
+      "missing": []
+    },
+    {
+      "id": "reviews",
+      "arm": "skip",
+      "words": 174,
+      "outputTokens": 335,
+      "text": "Ask every happy customer, at the moment they are most pleased, and make it one tap to do.\n\n1. **Get your direct review link.** In your Google Business Profile, click \"Ask for reviews\" to copy the short link. Turn it into a QR code for print.\n2. **Ask in person.** Ask right after a good result or compliment. Staff who ask directly get far more reviews than signs alone.\n3. **Follow up by text or email within 24 hours.** Keep it to two sentences and include the link. One polite reminder after a few days is fine.\n4. **Put the link everywhere customers already look.** Use receipts, invoices, email signatures, packaging, table cards and your website.\n5. **Reply to every review.** Thank positive reviewers by name, and answer negative ones calmly and factually. This encourages others to leave reviews.\n\nDo not offer discounts or gifts in exchange for reviews, and do not \"gate\" requests by only asking happy customers to post. Both break Google's policies and can get reviews removed or your profile suspended.",
+      "checked": false,
+      "factsPass": true,
+      "missing": []
+    },
+    {
+      "id": "skill",
+      "arm": "skip",
+      "words": 117,
+      "outputTokens": 207,
+      "text": "A Claude skill is a folder containing a `SKILL.md` file, which holds instructions, and optionally scripts or reference files that teach Claude how to do a specific task. Claude loads a skill only when the task matches its description, so it doesn't use up context the rest of the time.\n\nYou would install one to get consistent, repeatable results for work you do often. Examples are following your company's brand guidelines, producing a particular document format, running a specific code-review process, or using a tool the same way each time. It saves you from re-explaining the same instructions in every conversation.\n\nI'm answering from memory, so check Anthropic's documentation for the current install steps in your app.",
+      "checked": false,
+      "factsPass": true,
+      "missing": []
+    },
+    {
+      "id": "backup",
+      "arm": "skip",
+      "words": 173,
+      "outputTokens": 379,
+      "text": "Follow the 3-2-1 rule: keep three copies of your data, on two different types of storage, with one copy offsite.\n\nA practical setup:\n\n1. **Primary copy:** Keep working files on a cloud service such as Microsoft 365/OneDrive, Google Workspace or Dropbox, with version history turned on.\n2. **Local backup:** Use an external drive or a NAS (network-attached storage) with automatic scheduled backups. On Mac use Time Machine. On Windows use File History or backup software.\n3. **Offsite or separate backup:** Use a dedicated backup service such as Backblaze, Acronis or Veeam. Sync services alone are not backups, because deleted or ransomware-encrypted files can sync across.\n4. **Protect the backups:** Encrypt them, use multi-factor authentication on the accounts, and keep at least one copy that is offline or immutable so ransomware cannot reach it.\n5. **Test restores:** Restore a few files every quarter. An untested backup may not work when you need it.\n\nAlso back up SaaS data such as email, accounting and CRM, because providers usually do not guarantee recovery of your data.",
+      "checked": false,
+      "factsPass": true,
+      "missing": []
+    },
+    {
+      "id": "invoice",
+      "arm": "skip",
+      "words": 221,
+      "outputTokens": 568,
+      "text": "Contact the client today, in writing and by phone, and ask for a firm payment date. At 60 days you should escalate in steps.\n\n1. **Check first.** Confirm the invoice reached the right person, matches the agreed terms, and isn't disputed. Many late invoices are stuck in a approvals queue or sent to the wrong address.\n2. **Call and follow up by email.** Ask for a specific date, not \"soon\". Resend the invoice and note any agreement you reach.\n3. **Send a formal reminder** if you get no firm date within a few days. Cite the invoice number, the amount, the due date and the contract terms. State any late fees or interest that apply.\n4. **Pause new work** for this client until they pay, if your contract allows it.\n5. **Send a final demand** with a deadline, usually 7 to 14 days, saying you will take further action if they don't pay.\n6. **Escalate** if the deadline passes. Your options are a debt collection agency, a solicitor's letter, or a small-claims or county court claim.\n\nIf you're in the UK, the Late Payment of Commercial Debts Act lets you charge statutory interest and fixed compensation on business-to-business debts. Check the current rates on gov.uk. The rules differ in other countries, so tell me where you are if you want specifics.",
+      "checked": true,
+      "factsPass": true,
+      "missing": []
+    }
+  ]
+}

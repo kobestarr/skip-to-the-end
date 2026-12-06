@@ -1,0 +1,25 @@
+Skip to the End
+Copyright 2026 Kobi Omenaka (Kobestarr Digital)
+
+This skill is a modified version of the "caveman" skill from Caveman
+(https://github.com/JuliusBrussee/caveman), Copyright 2026 Julius Brussee,
+licensed under the Apache License, Version 2.0 (see LICENSE).
+Source file: skills/caveman/SKILL.md at commit
+2178ed6495c3c0ecd7d037e60acf3b1d0c554b97 (6 Oct 2026), shipped in Caveman v5.1.0.
+
+Changes made (6 Dec 2026):
+- Rewritten to answer in plain, complete sentences instead of caveman voice:
+  articles and normal grammar are kept; fragments and dropped words are removed.
+- Examples and wording aimed at business owners instead of developers.
+- Added rule 5 ("Say it once") and the mid-conversation "skip to the end" reply.
+- Removed the ultracave, megacave and status aliases and the hook integration.
+- Renamed. This is not Caveman and is not endorsed by or affiliated with
+  Julius Brussee. "Caveman" is a trademark of Julius Brussee.
+
+The evals/ folder copies the measurement method of Caveman's evals/llm_run.py
+(baseline, "Answer concisely." control, control plus skill) and includes an
+unmodified copy of Caveman's SKILL.md (evals/caveman-SKILL.md) for comparison,
+under the same Apache-2.0 licence.
+
+The name is a nod to Tim Bisley's line in Spaced (Channel 4, 1999 to 2001).
+No material from the programme is included.
