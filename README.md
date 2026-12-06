@@ -6,6 +6,8 @@ Say "skip to the end" after a long answer and you get just the conclusion.
 
 The name comes from Tim Bisley in Spaced.
 
+![Tim Bisley in Spaced saying "Skip to the end"](https://substack-post-media.s3.amazonaws.com/public/images/c2239b90-5030-4c4d-a1b0-2f4571476db4_480x320.gif)
+
 ## Install
 
 **Claude Code:** clone it into your skills folder, then start a new session.
